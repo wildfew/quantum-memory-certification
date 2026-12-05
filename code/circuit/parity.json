@@ -1,0 +1,98 @@
+[
+  {
+    "n": 144,
+    "T": 1,
+    "sector": "X",
+    "rank": 222,
+    "nonzero_columns": 2088,
+    "accumulator_cnot_count": 23002
+  },
+  {
+    "n": 144,
+    "T": 1,
+    "sector": "Z",
+    "rank": 150,
+    "nonzero_columns": 2088,
+    "accumulator_cnot_count": 16216
+  },
+  {
+    "n": 144,
+    "T": 2,
+    "sector": "X",
+    "rank": 294,
+    "nonzero_columns": 4176,
+    "accumulator_cnot_count": 48098
+  },
+  {
+    "n": 144,
+    "T": 2,
+    "sector": "Z",
+    "rank": 222,
+    "nonzero_columns": 4176,
+    "accumulator_cnot_count": 37400
+  },
+  {
+    "n": 144,
+    "T": 12,
+    "sector": "X",
+    "rank": 1014,
+    "nonzero_columns": 25056,
+    "accumulator_cnot_count": 572298
+  },
+  {
+    "n": 144,
+    "T": 12,
+    "sector": "Z",
+    "rank": 942,
+    "nonzero_columns": 25056,
+    "accumulator_cnot_count": 522480
+  },
+  {
+    "n": 288,
+    "T": 1,
+    "sector": "X",
+    "rank": 438,
+    "nonzero_columns": 4176,
+    "accumulator_cnot_count": 55236
+  },
+  {
+    "n": 288,
+    "T": 1,
+    "sector": "Z",
+    "rank": 294,
+    "nonzero_columns": 4176,
+    "accumulator_cnot_count": 45392
+  },
+  {
+    "n": 288,
+    "T": 2,
+    "sector": "X",
+    "rank": 582,
+    "nonzero_columns": 8352,
+    "accumulator_cnot_count": 114664
+  },
+  {
+    "n": 288,
+    "T": 2,
+    "sector": "Z",
+    "rank": 438,
+    "nonzero_columns": 8352,
+    "accumulator_cnot_count": 100720
+  },
+  {
+    "n": 288,
+    "T": 18,
+    "sector": "X",
+    "rank": 2886,
+    "nonzero_columns": 75168,
+    "accumulator_cnot_count": 2416808
+  },
+  {
+    "n": 288,
+    "T": 18,
+    "sector": "Z",
+    "rank": 2742,
+    "nonzero_columns": 75168,
+    "accumulator_cnot_count": 2337264
+  }
+]

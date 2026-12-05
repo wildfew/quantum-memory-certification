@@ -1,0 +1,146 @@
+[
+  {
+    "n": 144,
+    "cycles": 1,
+    "p": 0.001,
+    "shots": 100000,
+    "seed": 819232,
+    "X_shots": 50015,
+    "neither_fullOnly_terminalOnly_both": [
+      99999,
+      0,
+      1,
+      0
+    ],
+    "full": {
+      "misses": 0,
+      "upper95": 5.991374803885592e-05,
+      "upper_joint": 0.000109609774781413
+    },
+    "terminal": {
+      "misses": 1,
+      "upper95": 9.487551434905762e-05,
+      "upper_joint": 0.00015272801559707008
+    }
+  },
+  {
+    "n": 144,
+    "cycles": 2,
+    "p": 0.001,
+    "shots": 100000,
+    "seed": 819233,
+    "X_shots": 50060,
+    "neither_fullOnly_terminalOnly_both": [
+      99947,
+      2,
+      50,
+      1
+    ],
+    "full": {
+      "misses": 3,
+      "upper95": 0.00015506944492202265,
+      "upper_joint": 0.00022436613466069296
+    },
+    "terminal": {
+      "misses": 51,
+      "upper95": 0.0012879527614722,
+      "upper_joint": 0.0014599836263473611
+    }
+  },
+  {
+    "n": 144,
+    "cycles": 12,
+    "p": 0.001,
+    "shots": 2000,
+    "seed": 819243,
+    "X_shots": 1024,
+    "neither_fullOnly_terminalOnly_both": [
+      963,
+      0,
+      1031,
+      6
+    ],
+    "full": {
+      "misses": 6,
+      "upper95": 0.011825104003795996,
+      "upper_joint": 0.015900316959787112
+    },
+    "terminal": {
+      "misses": 1037,
+      "upper95": 1.0,
+      "upper_joint": 1.0
+    }
+  },
+  {
+    "n": 288,
+    "cycles": 1,
+    "p": 0.001,
+    "shots": 100000,
+    "seed": 826432,
+    "X_shots": 49847,
+    "neither_fullOnly_terminalOnly_both": [
+      99998,
+      0,
+      2,
+      0
+    ],
+    "full": {
+      "misses": 0,
+      "upper95": 5.991374803885592e-05,
+      "upper_joint": 0.000109609774781413
+    },
+    "terminal": {
+      "misses": 2,
+      "upper95": 0.00012591316804690114,
+      "upper_joint": 0.00018997492047558208
+    }
+  },
+  {
+    "n": 288,
+    "cycles": 2,
+    "p": 0.001,
+    "shots": 100000,
+    "seed": 826433,
+    "X_shots": 50065,
+    "neither_fullOnly_terminalOnly_both": [
+      99914,
+      6,
+      79,
+      1
+    ],
+    "full": {
+      "misses": 7,
+      "upper95": 0.0002629541924796808,
+      "upper_joint": 0.00034847982567409735
+    },
+    "terminal": {
+      "misses": 80,
+      "upper95": 0.0019268431072647643,
+      "upper_joint": 0.0021342794334562325
+    }
+  },
+  {
+    "n": 288,
+    "cycles": 18,
+    "p": 0.001,
+    "shots": 2000,
+    "seed": 826449,
+    "X_shots": 956,
+    "neither_fullOnly_terminalOnly_both": [
+      12,
+      0,
+      1947,
+      41
+    ],
+    "full": {
+      "misses": 41,
+      "upper95": 0.05303474061962988,
+      "upper_joint": 0.06077228050909734
+    },
+    "terminal": {
+      "misses": 1988,
+      "upper95": 1.0,
+      "upper_joint": 1.0
+    }
+  }
+]

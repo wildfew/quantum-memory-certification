@@ -1,0 +1,70 @@
+[
+  {
+    "n": 144,
+    "T": 1,
+    "design": {
+      "positive_weight_slots": 1152,
+      "total_pair_sampling_weight": "1253160",
+      "iid_weight_product_coefficient": "9740224/25"
+    },
+    "p": 0.001,
+    "shots_total": 2000000000,
+    "witness_weight": 9,
+    "iid_joint_mismatch_rate": 3.109012097417728e-07,
+    "design_count": 663,
+    "uncapped_population_bound": 0.0865797688888889,
+    "uncapped_finite_shot_bound_at_design_count": 0.09843512758198616,
+    "finite_shot_bound_at_design_count": 0.09843512758198616
+  },
+  {
+    "n": 144,
+    "T": 2,
+    "design": {
+      "positive_weight_slots": 2304,
+      "total_pair_sampling_weight": "5015376",
+      "iid_weight_product_coefficient": "38981504/25"
+    },
+    "p": 0.001,
+    "shots_total": 2000000000,
+    "witness_weight": 9,
+    "iid_joint_mismatch_rate": 3.108959647292646e-07,
+    "design_count": 663,
+    "uncapped_population_bound": 0.3465022577777778,
+    "uncapped_finite_shot_bound_at_design_count": 0.3939554218388964,
+    "finite_shot_bound_at_design_count": 0.3939554218388964
+  },
+  {
+    "n": 288,
+    "T": 1,
+    "design": {
+      "positive_weight_slots": 2304,
+      "total_pair_sampling_weight": "5015376",
+      "iid_weight_product_coefficient": "38981504/25"
+    },
+    "p": 0.001,
+    "shots_total": 2000000000,
+    "witness_weight": 27,
+    "iid_joint_mismatch_rate": 3.108959647292646e-07,
+    "design_count": 663,
+    "uncapped_population_bound": 0.1155007525925926,
+    "uncapped_finite_shot_bound_at_design_count": 0.1313184739462988,
+    "finite_shot_bound_at_design_count": 0.1313184739462988
+  },
+  {
+    "n": 288,
+    "T": 2,
+    "design": {
+      "positive_weight_slots": 4608,
+      "total_pair_sampling_weight": "20066976",
+      "iid_weight_product_coefficient": "155967232/25"
+    },
+    "p": 0.001,
+    "shots_total": 2000000000,
+    "witness_weight": 27,
+    "iid_joint_mismatch_rate": 3.108933443683792e-07,
+    "design_count": 663,
+    "uncapped_population_bound": 0.4621251318518519,
+    "uncapped_finite_shot_bound_at_design_count": 0.5254171701258298,
+    "finite_shot_bound_at_design_count": 0.5254171701258298
+  }
+]

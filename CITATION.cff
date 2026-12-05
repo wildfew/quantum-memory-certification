@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript in preferred-citation when using this work."
+title: "Limits of quantum memory certification from local error statistics: Reproduction package"
+authors:
+  - given-names: Qiwei
+    family-names: Zhang
+version: "1.0.0"
+date-released: "2026-12-05"
+repository-code: "https://github.com/wildfew/quantum-memory-certification"
+url: "https://github.com/wildfew/quantum-memory-certification/releases/tag/v1.0.0"
+keywords:
+  - quantum error correction
+  - quantum memory certification
+  - quantum LDPC codes
+  - surface code
+  - stabilizer syndromes
+  - logical entanglement infidelity
+  - correlated Pauli noise
+  - bivariate bicycle codes
+preferred-citation:
+  type: unpublished
+  title: "Limits of quantum memory certification from local error statistics"
+  authors:
+    - given-names: Qiwei
+      family-names: Zhang
+  year: 2026
+  month: 12
+  version: "1.0.0"
+  status: preprint
+  url: "https://github.com/wildfew/quantum-memory-certification/releases/tag/v1.0.0"

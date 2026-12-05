@@ -1,0 +1,38 @@
+[
+  {
+    "data_qubits": 144,
+    "noisy_cycles": 2,
+    "wire_occurrences": 4608,
+    "full_twirl_bits": 9216,
+    "record_rank": 492,
+    "joint_rank": 516,
+    "minimum_bits": 8700
+  },
+  {
+    "data_qubits": 144,
+    "noisy_cycles": 12,
+    "wire_occurrences": 27648,
+    "full_twirl_bits": 55296,
+    "record_rank": 1932,
+    "joint_rank": 1956,
+    "minimum_bits": 53340
+  },
+  {
+    "data_qubits": 288,
+    "noisy_cycles": 2,
+    "wire_occurrences": 9216,
+    "full_twirl_bits": 18432,
+    "record_rank": 996,
+    "joint_rank": 1020,
+    "minimum_bits": 17412
+  },
+  {
+    "data_qubits": 288,
+    "noisy_cycles": 18,
+    "wire_occurrences": 82944,
+    "full_twirl_bits": 165888,
+    "record_rank": 5604,
+    "joint_rank": 5628,
+    "minimum_bits": 160260
+  }
+]
