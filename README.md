@@ -24,4 +24,4 @@ Use the [reproduction guide](REPRODUCING.md) for full numerical replay, decoder 
 
 ## Cite the paper
 
-Use **Cite this repository** on GitHub or the metadata in [CITATION.cff](CITATION.cff). The [v1.0.0 release](https://github.com/wildfew/quantum-memory-certification/releases/tag/v1.0.0) identifies the manuscript and replication files for this version.
+Cite the preprint using [DOI 10.5281/zenodo.24866628](https://doi.org/10.5281/zenodo.24866628), **Cite this repository** on GitHub, or [CITATION.cff](CITATION.cff). The [v1.0.0 release](https://github.com/wildfew/quantum-memory-certification/releases/tag/v1.0.0) identifies the manuscript and replication files for this version.

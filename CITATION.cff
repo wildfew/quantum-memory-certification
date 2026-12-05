@@ -27,4 +27,5 @@ preferred-citation:
   month: 12
   version: "1.0.0"
   status: preprint
-  url: "https://github.com/wildfew/quantum-memory-certification/releases/tag/v1.0.0"
+  doi: "10.5281/zenodo.24866628"
+  url: "https://doi.org/10.5281/zenodo.24866628"
