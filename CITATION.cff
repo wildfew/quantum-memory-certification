@@ -1,13 +1,13 @@
 cff-version: 1.2.0
-message: "Please cite the manuscript in preferred-citation when using this work."
+message: "Please cite the archived preprint using the preferred citation below."
 title: "Limits of quantum memory certification from local error statistics: Reproduction package"
 authors:
   - given-names: Qiwei
     family-names: Zhang
-version: "1.0.0"
-date-released: "2026-12-05"
+version: "1.0.1"
+date-released: "2026-12-07"
 repository-code: "https://github.com/wildfew/quantum-memory-certification"
-url: "https://github.com/wildfew/quantum-memory-certification/releases/tag/v1.0.0"
+url: "https://github.com/wildfew/quantum-memory-certification/releases/tag/v1.0.1"
 keywords:
   - quantum error correction
   - quantum memory certification

@@ -2,7 +2,7 @@
 
 ## [Read the paper (PDF)](quantum-memory-certification.pdf)
 
-**[Download PDF](https://github.com/wildfew/quantum-memory-certification/releases/download/v1.0.0/quantum-memory-certification.pdf)** · [Download the full research package](https://github.com/wildfew/quantum-memory-certification/releases/download/v1.0.0/quantum-memory-certification-v1.0.0.zip)
+**[Download PDF](https://github.com/wildfew/quantum-memory-certification/releases/download/v1.0.1/quantum-memory-certification.pdf)** · [Download the full research package](https://github.com/wildfew/quantum-memory-certification/releases/download/v1.0.1/quantum-memory-certification-v1.0.1.zip)
 
 ## What the paper shows
 
@@ -24,4 +24,4 @@ Use the [reproduction guide](REPRODUCING.md) for full numerical replay, decoder 
 
 ## Cite the paper
 
-Cite the preprint using [DOI 10.5281/zenodo.24866628](https://doi.org/10.5281/zenodo.24866628), **Cite this repository** on GitHub, or [CITATION.cff](CITATION.cff). The [v1.0.0 release](https://github.com/wildfew/quantum-memory-certification/releases/tag/v1.0.0) identifies the manuscript and replication files for this version.
+The [v1.0.1 release](https://github.com/wildfew/quantum-memory-certification/releases/tag/v1.0.1) contains the revised manuscript and reproduction files. The Zenodo [DOI 10.5281/zenodo.24866628](https://doi.org/10.5281/zenodo.24866628) identifies the archived v1.0.0 preprint. Use **Cite this repository** on GitHub or [CITATION.cff](CITATION.cff) for its citation metadata.
