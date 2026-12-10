@@ -1,0 +1,56 @@
+[
+  {
+    "config": "d3_at_q6_7/X/r30",
+    "native_stim_matching_and_archived_harmony_exact_count_replay": true,
+    "all_five_block_counts_match": true,
+    "cut_witnesses_verified_from_full_raw_mechanisms": [
+      49.99818905,
+      54.9831096
+    ]
+  },
+  {
+    "config": "d3_at_q6_7/Z/r30",
+    "native_stim_matching_and_archived_harmony_exact_count_replay": true,
+    "all_five_block_counts_match": true,
+    "cut_witnesses_verified_from_full_raw_mechanisms": [
+      49.99380965,
+      54.9825964
+    ]
+  },
+  {
+    "config": "d5_at_q6_5/X/r30",
+    "native_stim_matching_and_archived_harmony_exact_count_replay": true,
+    "all_five_block_counts_match": true,
+    "cut_witnesses_verified_from_full_raw_mechanisms": [
+      49.99992814,
+      54.98339585
+    ]
+  },
+  {
+    "config": "d5_at_q6_5/Z/r30",
+    "native_stim_matching_and_archived_harmony_exact_count_replay": true,
+    "all_five_block_counts_match": true,
+    "cut_witnesses_verified_from_full_raw_mechanisms": [
+      49.99994475,
+      54.98339003
+    ]
+  },
+  {
+    "config": "d7_at_q6_7/X/r30",
+    "native_stim_matching_and_archived_harmony_exact_count_replay": true,
+    "all_five_block_counts_match": true,
+    "cut_witnesses_verified_from_full_raw_mechanisms": [
+      49.99999937,
+      54.9833997
+    ]
+  },
+  {
+    "config": "d7_at_q6_7/Z/r30",
+    "native_stim_matching_and_archived_harmony_exact_count_replay": true,
+    "all_five_block_counts_match": true,
+    "cut_witnesses_verified_from_full_raw_mechanisms": [
+      49.99999966,
+      54.98339973
+    ]
+  }
+]

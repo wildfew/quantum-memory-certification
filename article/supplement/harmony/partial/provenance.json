@@ -1,0 +1,22 @@
+{
+  "data": {
+    "record": "https://zenodo.org/records/13273331",
+    "doi": "10.5281/zenodo.13273331",
+    "release": "1.0.0",
+    "archive": "google_105Q_surface_code_d3_d5_d7.zip",
+    "upstream_md5": "21fa6ad35b395d838ebcdbc92e364a12",
+    "subset_sha256": "33e2d69b9db48be624d2a4751ba2a2b9a16951561fb49852c3005e2383ea2a4c",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Google Quantum AI and Collaborators. Public data for Quantum error correction below the surface code threshold. The enclosed source files are unmodified; masks, reconstructions and timing measurements are independent."
+  },
+  "method": "https://arxiv.org/html/2401.12434v3",
+  "local_full_engine": "same perturbations, two-pass matching and most-likely-error pooling as the local 51-member full/half study",
+  "cpu": "Apple M4",
+  "os": "macOS-15.2-arm64-arm-64bit-Mach-O",
+  "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)",
+  "study_date": "2026-12-08",
+  "frozen_design_sha256": "cbf76f4567a1bf5bfd18fef3b239d11d337e4b168ae3ef048e39c7c445e72e8a",
+  "extra_validation_protocol_sha256": "1fe0e6e929977fae8fcb33fc73db4e1e412442cefe0e7da4136c4e47f5a915c0",
+  "basis_specific_protocol_sha256": "8452b0c94eb92660e6e204dce597b811dfddbc182d5c194eb7e40a82fc9eef7a"
+}

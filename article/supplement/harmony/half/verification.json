@@ -1,0 +1,24 @@
+{
+  "brute_force_oracle": {
+    "all_syndromes": 16,
+    "members": 51,
+    "checked": [
+      "minimum prior cost",
+      "majority vote",
+      "vote count"
+    ],
+    "exact_on_both_arms": true
+  },
+  "willow": {
+    "X": {
+      "rescored_all_shots": 25000,
+      "repeat_subset_matched": 500,
+      "independent_timing_arithmetic": true
+    },
+    "Z": {
+      "rescored_all_shots": 25000,
+      "repeat_subset_matched": 500,
+      "independent_timing_arithmetic": true
+    }
+  }
+}

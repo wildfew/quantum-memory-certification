@@ -1,0 +1,34 @@
+{
+  "X": {
+    "archive_rows_one_based": [
+      25318,
+      29094,
+      30318,
+      34094,
+      35318,
+      39094,
+      40318,
+      44094,
+      45318,
+      49094
+    ],
+    "members": 51,
+    "exact_match_full_and_projected": true
+  },
+  "Z": {
+    "archive_rows_one_based": [
+      25318,
+      29094,
+      30318,
+      34094,
+      35318,
+      39094,
+      40318,
+      44094,
+      45318,
+      49094
+    ],
+    "members": 51,
+    "exact_match_full_and_projected": true
+  }
+}

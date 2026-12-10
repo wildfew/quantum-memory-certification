@@ -1,0 +1,67 @@
+{
+  "full": {
+    "edges": 7078,
+    "pairs": 18819,
+    "max_probability_difference": 2.7755575615628914e-17
+  },
+  "sites10": {
+    "edges": 6800,
+    "pairs": 18214,
+    "max_probability_difference": 6.938893903907228e-17
+  },
+  "late10": {
+    "edges": 6726,
+    "pairs": 16917,
+    "max_probability_difference": 1.3704315460216776e-16
+  },
+  "randA10": {
+    "edges": 6704,
+    "pairs": 17715,
+    "max_probability_difference": 7.979727989493313e-17
+  },
+  "randB10": {
+    "edges": 6707,
+    "pairs": 17658,
+    "max_probability_difference": 8.326672684688674e-17
+  },
+  "sites20": {
+    "edges": 6493,
+    "pairs": 17645,
+    "max_probability_difference": 6.938893903907228e-17
+  },
+  "late20": {
+    "edges": 6380,
+    "pairs": 15081,
+    "max_probability_difference": 1.3704315460216776e-16
+  },
+  "randA20": {
+    "edges": 6190,
+    "pairs": 16026,
+    "max_probability_difference": 1.1102230246251565e-16
+  },
+  "randB20": {
+    "edges": 6202,
+    "pairs": 15989,
+    "max_probability_difference": 9.020562075079397e-17
+  },
+  "sites30": {
+    "edges": 6152,
+    "pairs": 16376,
+    "max_probability_difference": 9.71445146547012e-17
+  },
+  "late30": {
+    "edges": 6027,
+    "pairs": 13179,
+    "max_probability_difference": 1.3704315460216776e-16
+  },
+  "randA30": {
+    "edges": 5694,
+    "pairs": 14083,
+    "max_probability_difference": 1.6566609195578508e-16
+  },
+  "randB30": {
+    "edges": 5739,
+    "pairs": 14079,
+    "max_probability_difference": 1.0581813203458523e-16
+  }
+}

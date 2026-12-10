@@ -1,0 +1,8 @@
+{
+  "decoder_shot_rows_rescored": 800000,
+  "arms_per_basis": 13,
+  "paired_timing_summaries_recomputed": 26,
+  "selection_and_two_half_replication_checked": true,
+  "primary_choice": "sites10",
+  "fastest_meeting_criterion_in_both_halves": "full"
+}

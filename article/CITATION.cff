@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "To cite the manuscript and accompanying reproducibility materials, use the following authorship and title."
+type: software
+version: "2026.12.10"
+title: "Reproducibility materials for Quantum memory certification with one and two local probes"
+authors:
+  - family-names: Zhang
+    given-names: Qiwei
+  - family-names: Liu
+    given-names: Weijian
+preferred-citation:
+  type: unpublished
+  title: "Quantum memory certification with one and two local probes"
+  authors:
+    - family-names: Zhang
+      given-names: Qiwei
+    - family-names: Liu
+      given-names: Weijian

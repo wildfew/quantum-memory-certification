@@ -1,0 +1,1095 @@
+{
+  "method": "one-sided inverted Bernoulli KL tail for the mean of independent, possibly heterogeneous error indicators",
+  "simultaneous_family": 108,
+  "family_noncoverage": "0.05",
+  "noncoverage_per_endpoint": "0.0004629629629629629629629629629629629629629629629629629629",
+  "matching_version": "2.3.1",
+  "records": [
+    {
+      "config": "d3_at_q6_7/X/r30",
+      "distance": 3,
+      "basis": "X",
+      "detectors_recorded": 240,
+      "detectors_projected": 124,
+      "first_archive_row_one_based": 25001,
+      "by_decoder": {
+        "projected_greedy": {
+          "pooled": {
+            "shots": 25000,
+            "misses": 8263,
+            "observed_percent": "33.052",
+            "upper_fraction": "0.342245936498",
+            "upper_percent_rounded_up": "34.23"
+          },
+          "blocks": [
+            {
+              "shots": 5000,
+              "misses": 1708,
+              "observed_percent": "34.16",
+              "upper_fraction": "0.368186578522",
+              "upper_percent_rounded_up": "36.82",
+              "archive_block": 6,
+              "sweep_hex_little_endian": "5201"
+            },
+            {
+              "shots": 5000,
+              "misses": 1697,
+              "observed_percent": "33.94",
+              "upper_fraction": "0.365950103197",
+              "upper_percent_rounded_up": "36.60",
+              "archive_block": 7,
+              "sweep_hex_little_endian": "6900"
+            },
+            {
+              "shots": 5000,
+              "misses": 1699,
+              "observed_percent": "33.98",
+              "upper_fraction": "0.366356781895",
+              "upper_percent_rounded_up": "36.64",
+              "archive_block": 8,
+              "sweep_hex_little_endian": "9601"
+            },
+            {
+              "shots": 5000,
+              "misses": 1683,
+              "observed_percent": "33.66",
+              "upper_fraction": "0.363102767565",
+              "upper_percent_rounded_up": "36.32",
+              "archive_block": 9,
+              "sweep_hex_little_endian": "4200"
+            },
+            {
+              "shots": 5000,
+              "misses": 1476,
+              "observed_percent": "29.52",
+              "upper_fraction": "0.320879177319",
+              "upper_percent_rounded_up": "32.09",
+              "archive_block": 10,
+              "sweep_hex_little_endian": "bd01"
+            }
+          ],
+          "max_block_upper_percent_rounded_up": "36.82"
+        },
+        "projected_matching": {
+          "pooled": {
+            "shots": 25000,
+            "misses": 7962,
+            "observed_percent": "31.848",
+            "upper_fraction": "0.330099035418",
+            "upper_percent_rounded_up": "33.01"
+          },
+          "blocks": [
+            {
+              "shots": 5000,
+              "misses": 1625,
+              "observed_percent": "32.5",
+              "upper_fraction": "0.351295641311",
+              "upper_percent_rounded_up": "35.13",
+              "archive_block": 6,
+              "sweep_hex_little_endian": "5201"
+            },
+            {
+              "shots": 5000,
+              "misses": 1613,
+              "observed_percent": "32.26",
+              "upper_fraction": "0.348850542021",
+              "upper_percent_rounded_up": "34.89",
+              "archive_block": 7,
+              "sweep_hex_little_endian": "6900"
+            },
+            {
+              "shots": 5000,
+              "misses": 1641,
+              "observed_percent": "32.82",
+              "upper_fraction": "0.354554568214",
+              "upper_percent_rounded_up": "35.46",
+              "archive_block": 8,
+              "sweep_hex_little_endian": "9601"
+            },
+            {
+              "shots": 5000,
+              "misses": 1642,
+              "observed_percent": "32.84",
+              "upper_fraction": "0.354758205611",
+              "upper_percent_rounded_up": "35.48",
+              "archive_block": 9,
+              "sweep_hex_little_endian": "4200"
+            },
+            {
+              "shots": 5000,
+              "misses": 1441,
+              "observed_percent": "28.82",
+              "upper_fraction": "0.313715987882",
+              "upper_percent_rounded_up": "31.38",
+              "archive_block": 10,
+              "sweep_hex_little_endian": "bd01"
+            }
+          ],
+          "max_block_upper_percent_rounded_up": "35.48"
+        },
+        "archived_harmony": {
+          "pooled": {
+            "shots": 25000,
+            "misses": 6849,
+            "observed_percent": "27.396",
+            "upper_fraction": "0.285104264939",
+            "upper_percent_rounded_up": "28.52"
+          },
+          "blocks": [
+            {
+              "shots": 5000,
+              "misses": 1353,
+              "observed_percent": "27.06",
+              "upper_fraction": "0.295673084208",
+              "upper_percent_rounded_up": "29.57",
+              "archive_block": 6,
+              "sweep_hex_little_endian": "5201"
+            },
+            {
+              "shots": 5000,
+              "misses": 1427,
+              "observed_percent": "28.54",
+              "upper_fraction": "0.310848678336",
+              "upper_percent_rounded_up": "31.09",
+              "archive_block": 7,
+              "sweep_hex_little_endian": "6900"
+            },
+            {
+              "shots": 5000,
+              "misses": 1400,
+              "observed_percent": "28",
+              "upper_fraction": "0.305315532956",
+              "upper_percent_rounded_up": "30.54",
+              "archive_block": 8,
+              "sweep_hex_little_endian": "9601"
+            },
+            {
+              "shots": 5000,
+              "misses": 1385,
+              "observed_percent": "27.7",
+              "upper_fraction": "0.302239642932",
+              "upper_percent_rounded_up": "30.23",
+              "archive_block": 9,
+              "sweep_hex_little_endian": "4200"
+            },
+            {
+              "shots": 5000,
+              "misses": 1284,
+              "observed_percent": "25.68",
+              "upper_fraction": "0.281491759262",
+              "upper_percent_rounded_up": "28.15",
+              "archive_block": 10,
+              "sweep_hex_little_endian": "bd01"
+            }
+          ],
+          "max_block_upper_percent_rounded_up": "31.09"
+        }
+      }
+    },
+    {
+      "config": "d3_at_q6_7/Z/r30",
+      "distance": 3,
+      "basis": "Z",
+      "detectors_recorded": 240,
+      "detectors_projected": 124,
+      "first_archive_row_one_based": 25001,
+      "by_decoder": {
+        "projected_greedy": {
+          "pooled": {
+            "shots": 25000,
+            "misses": 6708,
+            "observed_percent": "26.832",
+            "upper_fraction": "0.279394633605",
+            "upper_percent_rounded_up": "27.94"
+          },
+          "blocks": [
+            {
+              "shots": 5000,
+              "misses": 1363,
+              "observed_percent": "27.26",
+              "upper_fraction": "0.297725821162",
+              "upper_percent_rounded_up": "29.78",
+              "archive_block": 6,
+              "sweep_hex_little_endian": "e101"
+            },
+            {
+              "shots": 5000,
+              "misses": 1362,
+              "observed_percent": "27.24",
+              "upper_fraction": "0.297520575733",
+              "upper_percent_rounded_up": "29.76",
+              "archive_block": 7,
+              "sweep_hex_little_endian": "a700"
+            },
+            {
+              "shots": 5000,
+              "misses": 1309,
+              "observed_percent": "26.18",
+              "upper_fraction": "0.286633485719",
+              "upper_percent_rounded_up": "28.67",
+              "archive_block": 8,
+              "sweep_hex_little_endian": "5801"
+            },
+            {
+              "shots": 5000,
+              "misses": 1349,
+              "observed_percent": "26.98",
+              "upper_fraction": "0.294851813016",
+              "upper_percent_rounded_up": "29.49",
+              "archive_block": 9,
+              "sweep_hex_little_endian": "f900"
+            },
+            {
+              "shots": 5000,
+              "misses": 1325,
+              "observed_percent": "26.5",
+              "upper_fraction": "0.289922050000",
+              "upper_percent_rounded_up": "29.00",
+              "archive_block": 10,
+              "sweep_hex_little_endian": "0601"
+            }
+          ],
+          "max_block_upper_percent_rounded_up": "29.78"
+        },
+        "projected_matching": {
+          "pooled": {
+            "shots": 25000,
+            "misses": 6356,
+            "observed_percent": "25.424",
+            "upper_fraction": "0.265130814179",
+            "upper_percent_rounded_up": "26.52"
+          },
+          "blocks": [
+            {
+              "shots": 5000,
+              "misses": 1301,
+              "observed_percent": "26.02",
+              "upper_fraction": "0.284988579688",
+              "upper_percent_rounded_up": "28.50",
+              "archive_block": 6,
+              "sweep_hex_little_endian": "e101"
+            },
+            {
+              "shots": 5000,
+              "misses": 1278,
+              "observed_percent": "25.56",
+              "upper_fraction": "0.280257130800",
+              "upper_percent_rounded_up": "28.03",
+              "archive_block": 7,
+              "sweep_hex_little_endian": "a700"
+            },
+            {
+              "shots": 5000,
+              "misses": 1226,
+              "observed_percent": "24.52",
+              "upper_fraction": "0.269546843653",
+              "upper_percent_rounded_up": "26.96",
+              "archive_block": 8,
+              "sweep_hex_little_endian": "5801"
+            },
+            {
+              "shots": 5000,
+              "misses": 1278,
+              "observed_percent": "25.56",
+              "upper_fraction": "0.280257130800",
+              "upper_percent_rounded_up": "28.03",
+              "archive_block": 9,
+              "sweep_hex_little_endian": "f900"
+            },
+            {
+              "shots": 5000,
+              "misses": 1273,
+              "observed_percent": "25.46",
+              "upper_fraction": "0.279228090491",
+              "upper_percent_rounded_up": "27.93",
+              "archive_block": 10,
+              "sweep_hex_little_endian": "0601"
+            }
+          ],
+          "max_block_upper_percent_rounded_up": "28.50"
+        },
+        "archived_harmony": {
+          "pooled": {
+            "shots": 25000,
+            "misses": 5388,
+            "observed_percent": "21.552",
+            "upper_fraction": "0.225825839576",
+            "upper_percent_rounded_up": "22.59"
+          },
+          "blocks": [
+            {
+              "shots": 5000,
+              "misses": 1105,
+              "observed_percent": "22.1",
+              "upper_fraction": "0.244550602804",
+              "upper_percent_rounded_up": "24.46",
+              "archive_block": 6,
+              "sweep_hex_little_endian": "e101"
+            },
+            {
+              "shots": 5000,
+              "misses": 1067,
+              "observed_percent": "21.34",
+              "upper_fraction": "0.236677731779",
+              "upper_percent_rounded_up": "23.67",
+              "archive_block": 7,
+              "sweep_hex_little_endian": "a700"
+            },
+            {
+              "shots": 5000,
+              "misses": 1068,
+              "observed_percent": "21.36",
+              "upper_fraction": "0.236885059447",
+              "upper_percent_rounded_up": "23.69",
+              "archive_block": 8,
+              "sweep_hex_little_endian": "5801"
+            },
+            {
+              "shots": 5000,
+              "misses": 1091,
+              "observed_percent": "21.82",
+              "upper_fraction": "0.241651394738",
+              "upper_percent_rounded_up": "24.17",
+              "archive_block": 9,
+              "sweep_hex_little_endian": "f900"
+            },
+            {
+              "shots": 5000,
+              "misses": 1057,
+              "observed_percent": "21.14",
+              "upper_fraction": "0.234604011385",
+              "upper_percent_rounded_up": "23.47",
+              "archive_block": 10,
+              "sweep_hex_little_endian": "0601"
+            }
+          ],
+          "max_block_upper_percent_rounded_up": "24.46"
+        }
+      }
+    },
+    {
+      "config": "d5_at_q6_5/X/r30",
+      "distance": 5,
+      "basis": "X",
+      "detectors_recorded": 720,
+      "detectors_projected": 372,
+      "first_archive_row_one_based": 25001,
+      "by_decoder": {
+        "projected_greedy": {
+          "pooled": {
+            "shots": 25000,
+            "misses": 7888,
+            "observed_percent": "31.552",
+            "upper_fraction": "0.327111404287",
+            "upper_percent_rounded_up": "32.72"
+          },
+          "blocks": [
+            {
+              "shots": 5000,
+              "misses": 1599,
+              "observed_percent": "31.98",
+              "upper_fraction": "0.345996940094",
+              "upper_percent_rounded_up": "34.60",
+              "archive_block": 6,
+              "sweep_hex_little_endian": "a1d44f01"
+            },
+            {
+              "shots": 5000,
+              "misses": 1561,
+              "observed_percent": "31.22",
+              "upper_fraction": "0.338246039050",
+              "upper_percent_rounded_up": "33.83",
+              "archive_block": 7,
+              "sweep_hex_little_endian": "94755d00"
+            },
+            {
+              "shots": 5000,
+              "misses": 1578,
+              "observed_percent": "31.56",
+              "upper_fraction": "0.341714530610",
+              "upper_percent_rounded_up": "34.18",
+              "archive_block": 8,
+              "sweep_hex_little_endian": "6b8aa201"
+            },
+            {
+              "shots": 5000,
+              "misses": 1581,
+              "observed_percent": "31.62",
+              "upper_fraction": "0.342326451607",
+              "upper_percent_rounded_up": "34.24",
+              "archive_block": 9,
+              "sweep_hex_little_endian": "d6108000"
+            },
+            {
+              "shots": 5000,
+              "misses": 1569,
+              "observed_percent": "31.38",
+              "upper_fraction": "0.339878469683",
+              "upper_percent_rounded_up": "33.99",
+              "archive_block": 10,
+              "sweep_hex_little_endian": "29ef7f01"
+            }
+          ],
+          "max_block_upper_percent_rounded_up": "34.60"
+        },
+        "projected_matching": {
+          "pooled": {
+            "shots": 25000,
+            "misses": 4568,
+            "observed_percent": "18.272",
+            "upper_fraction": "0.192426178176",
+            "upper_percent_rounded_up": "19.25"
+          },
+          "blocks": [
+            {
+              "shots": 5000,
+              "misses": 913,
+              "observed_percent": "18.26",
+              "upper_fraction": "0.204647757979",
+              "upper_percent_rounded_up": "20.47",
+              "archive_block": 6,
+              "sweep_hex_little_endian": "a1d44f01"
+            },
+            {
+              "shots": 5000,
+              "misses": 882,
+              "observed_percent": "17.64",
+              "upper_fraction": "0.198173958605",
+              "upper_percent_rounded_up": "19.82",
+              "archive_block": 7,
+              "sweep_hex_little_endian": "94755d00"
+            },
+            {
+              "shots": 5000,
+              "misses": 950,
+              "observed_percent": "19",
+              "upper_fraction": "0.212362512664",
+              "upper_percent_rounded_up": "21.24",
+              "archive_block": 8,
+              "sweep_hex_little_endian": "6b8aa201"
+            },
+            {
+              "shots": 5000,
+              "misses": 889,
+              "observed_percent": "17.78",
+              "upper_fraction": "0.199636609241",
+              "upper_percent_rounded_up": "19.97",
+              "archive_block": 9,
+              "sweep_hex_little_endian": "d6108000"
+            },
+            {
+              "shots": 5000,
+              "misses": 934,
+              "observed_percent": "18.68",
+              "upper_fraction": "0.209027975200",
+              "upper_percent_rounded_up": "20.91",
+              "archive_block": 10,
+              "sweep_hex_little_endian": "29ef7f01"
+            }
+          ],
+          "max_block_upper_percent_rounded_up": "21.24"
+        },
+        "archived_harmony": {
+          "pooled": {
+            "shots": 25000,
+            "misses": 2751,
+            "observed_percent": "11.004",
+            "upper_fraction": "0.117955062351",
+            "upper_percent_rounded_up": "11.80"
+          },
+          "blocks": [
+            {
+              "shots": 5000,
+              "misses": 538,
+              "observed_percent": "10.76",
+              "upper_fraction": "0.125571315763",
+              "upper_percent_rounded_up": "12.56",
+              "archive_block": 6,
+              "sweep_hex_little_endian": "a1d44f01"
+            },
+            {
+              "shots": 5000,
+              "misses": 545,
+              "observed_percent": "10.9",
+              "upper_fraction": "0.127066054779",
+              "upper_percent_rounded_up": "12.71",
+              "archive_block": 7,
+              "sweep_hex_little_endian": "94755d00"
+            },
+            {
+              "shots": 5000,
+              "misses": 537,
+              "observed_percent": "10.74",
+              "upper_fraction": "0.125357707700",
+              "upper_percent_rounded_up": "12.54",
+              "archive_block": 8,
+              "sweep_hex_little_endian": "6b8aa201"
+            },
+            {
+              "shots": 5000,
+              "misses": 576,
+              "observed_percent": "11.52",
+              "upper_fraction": "0.133675060298",
+              "upper_percent_rounded_up": "13.37",
+              "archive_block": 9,
+              "sweep_hex_little_endian": "d6108000"
+            },
+            {
+              "shots": 5000,
+              "misses": 555,
+              "observed_percent": "11.1",
+              "upper_fraction": "0.129199848076",
+              "upper_percent_rounded_up": "12.92",
+              "archive_block": 10,
+              "sweep_hex_little_endian": "29ef7f01"
+            }
+          ],
+          "max_block_upper_percent_rounded_up": "13.37"
+        }
+      }
+    },
+    {
+      "config": "d5_at_q6_5/Z/r30",
+      "distance": 5,
+      "basis": "Z",
+      "detectors_recorded": 720,
+      "detectors_projected": 372,
+      "first_archive_row_one_based": 25001,
+      "by_decoder": {
+        "projected_greedy": {
+          "pooled": {
+            "shots": 25000,
+            "misses": 8158,
+            "observed_percent": "32.632",
+            "upper_fraction": "0.338009637723",
+            "upper_percent_rounded_up": "33.81"
+          },
+          "blocks": [
+            {
+              "shots": 5000,
+              "misses": 1637,
+              "observed_percent": "32.74",
+              "upper_fraction": "0.353739965157",
+              "upper_percent_rounded_up": "35.38",
+              "archive_block": 6,
+              "sweep_hex_little_endian": "963ca001"
+            },
+            {
+              "shots": 5000,
+              "misses": 1620,
+              "observed_percent": "32.4",
+              "upper_fraction": "0.350276944434",
+              "upper_percent_rounded_up": "35.03",
+              "archive_block": 7,
+              "sweep_hex_little_endian": "1b456200"
+            },
+            {
+              "shots": 5000,
+              "misses": 1665,
+              "observed_percent": "33.3",
+              "upper_fraction": "0.359440396370",
+              "upper_percent_rounded_up": "35.95",
+              "archive_block": 8,
+              "sweep_hex_little_endian": "e4ba9d01"
+            },
+            {
+              "shots": 5000,
+              "misses": 1556,
+              "observed_percent": "31.12",
+              "upper_fraction": "0.337225589284",
+              "upper_percent_rounded_up": "33.73",
+              "archive_block": 9,
+              "sweep_hex_little_endian": "4fb0eb00"
+            },
+            {
+              "shots": 5000,
+              "misses": 1680,
+              "observed_percent": "33.6",
+              "upper_fraction": "0.362492490715",
+              "upper_percent_rounded_up": "36.25",
+              "archive_block": 10,
+              "sweep_hex_little_endian": "b04f1401"
+            }
+          ],
+          "max_block_upper_percent_rounded_up": "36.25"
+        },
+        "projected_matching": {
+          "pooled": {
+            "shots": 25000,
+            "misses": 4029,
+            "observed_percent": "16.116",
+            "upper_fraction": "0.170410263236",
+            "upper_percent_rounded_up": "17.05"
+          },
+          "blocks": [
+            {
+              "shots": 5000,
+              "misses": 847,
+              "observed_percent": "16.94",
+              "upper_fraction": "0.190853271688",
+              "upper_percent_rounded_up": "19.09",
+              "archive_block": 6,
+              "sweep_hex_little_endian": "963ca001"
+            },
+            {
+              "shots": 5000,
+              "misses": 808,
+              "observed_percent": "16.16",
+              "upper_fraction": "0.182680780757",
+              "upper_percent_rounded_up": "18.27",
+              "archive_block": 7,
+              "sweep_hex_little_endian": "1b456200"
+            },
+            {
+              "shots": 5000,
+              "misses": 797,
+              "observed_percent": "15.94",
+              "upper_fraction": "0.180372711390",
+              "upper_percent_rounded_up": "18.04",
+              "archive_block": 8,
+              "sweep_hex_little_endian": "e4ba9d01"
+            },
+            {
+              "shots": 5000,
+              "misses": 753,
+              "observed_percent": "15.06",
+              "upper_fraction": "0.171126556025",
+              "upper_percent_rounded_up": "17.12",
+              "archive_block": 9,
+              "sweep_hex_little_endian": "4fb0eb00"
+            },
+            {
+              "shots": 5000,
+              "misses": 824,
+              "observed_percent": "16.48",
+              "upper_fraction": "0.186035583471",
+              "upper_percent_rounded_up": "18.61",
+              "archive_block": 10,
+              "sweep_hex_little_endian": "b04f1401"
+            }
+          ],
+          "max_block_upper_percent_rounded_up": "19.09"
+        },
+        "archived_harmony": {
+          "pooled": {
+            "shots": 25000,
+            "misses": 2499,
+            "observed_percent": "9.996",
+            "upper_fraction": "0.107557305334",
+            "upper_percent_rounded_up": "10.76"
+          },
+          "blocks": [
+            {
+              "shots": 5000,
+              "misses": 517,
+              "observed_percent": "10.34",
+              "upper_fraction": "0.121081575121",
+              "upper_percent_rounded_up": "12.11",
+              "archive_block": 6,
+              "sweep_hex_little_endian": "963ca001"
+            },
+            {
+              "shots": 5000,
+              "misses": 494,
+              "observed_percent": "9.88",
+              "upper_fraction": "0.116154314711",
+              "upper_percent_rounded_up": "11.62",
+              "archive_block": 7,
+              "sweep_hex_little_endian": "1b456200"
+            },
+            {
+              "shots": 5000,
+              "misses": 507,
+              "observed_percent": "10.14",
+              "upper_fraction": "0.118940597193",
+              "upper_percent_rounded_up": "11.90",
+              "archive_block": 8,
+              "sweep_hex_little_endian": "e4ba9d01"
+            },
+            {
+              "shots": 5000,
+              "misses": 493,
+              "observed_percent": "9.86",
+              "upper_fraction": "0.115939841288",
+              "upper_percent_rounded_up": "11.60",
+              "archive_block": 9,
+              "sweep_hex_little_endian": "4fb0eb00"
+            },
+            {
+              "shots": 5000,
+              "misses": 488,
+              "observed_percent": "9.76",
+              "upper_fraction": "0.114867160305",
+              "upper_percent_rounded_up": "11.49",
+              "archive_block": 10,
+              "sweep_hex_little_endian": "b04f1401"
+            }
+          ],
+          "max_block_upper_percent_rounded_up": "12.11"
+        }
+      }
+    },
+    {
+      "config": "d7_at_q6_7/X/r30",
+      "distance": 7,
+      "basis": "X",
+      "detectors_recorded": 1440,
+      "detectors_projected": 744,
+      "first_archive_row_one_based": 25001,
+      "by_decoder": {
+        "projected_greedy": {
+          "pooled": {
+            "shots": 25000,
+            "misses": 8807,
+            "observed_percent": "35.228",
+            "upper_fraction": "0.364177405361",
+            "upper_percent_rounded_up": "36.42"
+          },
+          "blocks": [
+            {
+              "shots": 5000,
+              "misses": 1803,
+              "observed_percent": "36.06",
+              "upper_fraction": "0.387475767912",
+              "upper_percent_rounded_up": "38.75",
+              "archive_block": 6,
+              "sweep_hex_little_endian": "39cc6b5373cf01"
+            },
+            {
+              "shots": 5000,
+              "misses": 1707,
+              "observed_percent": "34.14",
+              "upper_fraction": "0.367983288566",
+              "upper_percent_rounded_up": "36.80",
+              "archive_block": 7,
+              "sweep_hex_little_endian": "c39f2407a9c200"
+            },
+            {
+              "shots": 5000,
+              "misses": 1786,
+              "observed_percent": "35.72",
+              "upper_fraction": "0.384027378997",
+              "upper_percent_rounded_up": "38.41",
+              "archive_block": 8,
+              "sweep_hex_little_endian": "3c60dbf8563d01"
+            },
+            {
+              "shots": 5000,
+              "misses": 1751,
+              "observed_percent": "35.02",
+              "upper_fraction": "0.376923167628",
+              "upper_percent_rounded_up": "37.70",
+              "archive_block": 9,
+              "sweep_hex_little_endian": "d9d3825aae0600"
+            },
+            {
+              "shots": 5000,
+              "misses": 1760,
+              "observed_percent": "35.2",
+              "upper_fraction": "0.378750557828",
+              "upper_percent_rounded_up": "37.88",
+              "archive_block": 10,
+              "sweep_hex_little_endian": "262c7da551f901"
+            }
+          ],
+          "max_block_upper_percent_rounded_up": "38.75"
+        },
+        "projected_matching": {
+          "pooled": {
+            "shots": 25000,
+            "misses": 2959,
+            "observed_percent": "11.836",
+            "upper_fraction": "0.126521732887",
+            "upper_percent_rounded_up": "12.66"
+          },
+          "blocks": [
+            {
+              "shots": 5000,
+              "misses": 612,
+              "observed_percent": "12.24",
+              "upper_fraction": "0.141329613414",
+              "upper_percent_rounded_up": "14.14",
+              "archive_block": 6,
+              "sweep_hex_little_endian": "39cc6b5373cf01"
+            },
+            {
+              "shots": 5000,
+              "misses": 571,
+              "observed_percent": "11.42",
+              "upper_fraction": "0.132610226469",
+              "upper_percent_rounded_up": "13.27",
+              "archive_block": 7,
+              "sweep_hex_little_endian": "c39f2407a9c200"
+            },
+            {
+              "shots": 5000,
+              "misses": 622,
+              "observed_percent": "12.44",
+              "upper_fraction": "0.143452198888",
+              "upper_percent_rounded_up": "14.35",
+              "archive_block": 8,
+              "sweep_hex_little_endian": "3c60dbf8563d01"
+            },
+            {
+              "shots": 5000,
+              "misses": 572,
+              "observed_percent": "11.44",
+              "upper_fraction": "0.132823227429",
+              "upper_percent_rounded_up": "13.29",
+              "archive_block": 9,
+              "sweep_hex_little_endian": "d9d3825aae0600"
+            },
+            {
+              "shots": 5000,
+              "misses": 582,
+              "observed_percent": "11.64",
+              "upper_fraction": "0.134952300916",
+              "upper_percent_rounded_up": "13.50",
+              "archive_block": 10,
+              "sweep_hex_little_endian": "262c7da551f901"
+            }
+          ],
+          "max_block_upper_percent_rounded_up": "14.35"
+        },
+        "archived_harmony": {
+          "pooled": {
+            "shots": 25000,
+            "misses": 1475,
+            "observed_percent": "5.9",
+            "upper_fraction": "0.065020671314",
+            "upper_percent_rounded_up": "6.51"
+          },
+          "blocks": [
+            {
+              "shots": 5000,
+              "misses": 302,
+              "observed_percent": "6.04",
+              "upper_fraction": "0.074506025724",
+              "upper_percent_rounded_up": "7.46",
+              "archive_block": 6,
+              "sweep_hex_little_endian": "39cc6b5373cf01"
+            },
+            {
+              "shots": 5000,
+              "misses": 281,
+              "observed_percent": "5.62",
+              "upper_fraction": "0.069876894467",
+              "upper_percent_rounded_up": "6.99",
+              "archive_block": 7,
+              "sweep_hex_little_endian": "c39f2407a9c200"
+            },
+            {
+              "shots": 5000,
+              "misses": 320,
+              "observed_percent": "6.4",
+              "upper_fraction": "0.078459447430",
+              "upper_percent_rounded_up": "7.85",
+              "archive_block": 8,
+              "sweep_hex_little_endian": "3c60dbf8563d01"
+            },
+            {
+              "shots": 5000,
+              "misses": 296,
+              "observed_percent": "5.92",
+              "upper_fraction": "0.073185333080",
+              "upper_percent_rounded_up": "7.32",
+              "archive_block": 9,
+              "sweep_hex_little_endian": "d9d3825aae0600"
+            },
+            {
+              "shots": 5000,
+              "misses": 276,
+              "observed_percent": "5.52",
+              "upper_fraction": "0.068771860726",
+              "upper_percent_rounded_up": "6.88",
+              "archive_block": 10,
+              "sweep_hex_little_endian": "262c7da551f901"
+            }
+          ],
+          "max_block_upper_percent_rounded_up": "7.85"
+        }
+      }
+    },
+    {
+      "config": "d7_at_q6_7/Z/r30",
+      "distance": 7,
+      "basis": "Z",
+      "detectors_recorded": 1440,
+      "detectors_projected": 744,
+      "first_archive_row_one_based": 25001,
+      "by_decoder": {
+        "projected_greedy": {
+          "pooled": {
+            "shots": 25000,
+            "misses": 8987,
+            "observed_percent": "35.948",
+            "upper_fraction": "0.371428157282",
+            "upper_percent_rounded_up": "37.15"
+          },
+          "blocks": [
+            {
+              "shots": 5000,
+              "misses": 1765,
+              "observed_percent": "35.3",
+              "upper_fraction": "0.379765596736",
+              "upper_percent_rounded_up": "37.98",
+              "archive_block": 6,
+              "sweep_hex_little_endian": "a34887d1735501"
+            },
+            {
+              "shots": 5000,
+              "misses": 1792,
+              "observed_percent": "35.84",
+              "upper_fraction": "0.385244622934",
+              "upper_percent_rounded_up": "38.53",
+              "archive_block": 7,
+              "sweep_hex_little_endian": "7e437d56217800"
+            },
+            {
+              "shots": 5000,
+              "misses": 1845,
+              "observed_percent": "36.9",
+              "upper_fraction": "0.395989142773",
+              "upper_percent_rounded_up": "39.60",
+              "archive_block": 8,
+              "sweep_hex_little_endian": "81bc82a9de8701"
+            },
+            {
+              "shots": 5000,
+              "misses": 1821,
+              "observed_percent": "36.42",
+              "upper_fraction": "0.391125429049",
+              "upper_percent_rounded_up": "39.12",
+              "archive_block": 9,
+              "sweep_hex_little_endian": "b0093d71b5c000"
+            },
+            {
+              "shots": 5000,
+              "misses": 1764,
+              "observed_percent": "35.28",
+              "upper_fraction": "0.379562599101",
+              "upper_percent_rounded_up": "37.96",
+              "archive_block": 10,
+              "sweep_hex_little_endian": "4ff6c28e4a3f01"
+            }
+          ],
+          "max_block_upper_percent_rounded_up": "39.60"
+        },
+        "projected_matching": {
+          "pooled": {
+            "shots": 25000,
+            "misses": 2989,
+            "observed_percent": "11.956",
+            "upper_fraction": "0.127756232467",
+            "upper_percent_rounded_up": "12.78"
+          },
+          "blocks": [
+            {
+              "shots": 5000,
+              "misses": 633,
+              "observed_percent": "12.66",
+              "upper_fraction": "0.145785268270",
+              "upper_percent_rounded_up": "14.58",
+              "archive_block": 6,
+              "sweep_hex_little_endian": "a34887d1735501"
+            },
+            {
+              "shots": 5000,
+              "misses": 591,
+              "observed_percent": "11.82",
+              "upper_fraction": "0.136867033429",
+              "upper_percent_rounded_up": "13.69",
+              "archive_block": 7,
+              "sweep_hex_little_endian": "7e437d56217800"
+            },
+            {
+              "shots": 5000,
+              "misses": 607,
+              "observed_percent": "12.14",
+              "upper_fraction": "0.140267734025",
+              "upper_percent_rounded_up": "14.03",
+              "archive_block": 8,
+              "sweep_hex_little_endian": "81bc82a9de8701"
+            },
+            {
+              "shots": 5000,
+              "misses": 631,
+              "observed_percent": "12.62",
+              "upper_fraction": "0.145361210328",
+              "upper_percent_rounded_up": "14.54",
+              "archive_block": 9,
+              "sweep_hex_little_endian": "b0093d71b5c000"
+            },
+            {
+              "shots": 5000,
+              "misses": 527,
+              "observed_percent": "10.54",
+              "upper_fraction": "0.123220595625",
+              "upper_percent_rounded_up": "12.33",
+              "archive_block": 10,
+              "sweep_hex_little_endian": "4ff6c28e4a3f01"
+            }
+          ],
+          "max_block_upper_percent_rounded_up": "14.58"
+        },
+        "archived_harmony": {
+          "pooled": {
+            "shots": 25000,
+            "misses": 1454,
+            "observed_percent": "5.816",
+            "upper_fraction": "0.064141903565",
+            "upper_percent_rounded_up": "6.42"
+          },
+          "blocks": [
+            {
+              "shots": 5000,
+              "misses": 296,
+              "observed_percent": "5.92",
+              "upper_fraction": "0.073185333080",
+              "upper_percent_rounded_up": "7.32",
+              "archive_block": 6,
+              "sweep_hex_little_endian": "a34887d1735501"
+            },
+            {
+              "shots": 5000,
+              "misses": 286,
+              "observed_percent": "5.72",
+              "upper_fraction": "0.070980799538",
+              "upper_percent_rounded_up": "7.10",
+              "archive_block": 7,
+              "sweep_hex_little_endian": "7e437d56217800"
+            },
+            {
+              "shots": 5000,
+              "misses": 284,
+              "observed_percent": "5.68",
+              "upper_fraction": "0.070539371154",
+              "upper_percent_rounded_up": "7.06",
+              "archive_block": 8,
+              "sweep_hex_little_endian": "81bc82a9de8701"
+            },
+            {
+              "shots": 5000,
+              "misses": 325,
+              "observed_percent": "6.5",
+              "upper_fraction": "0.079555413888",
+              "upper_percent_rounded_up": "7.96",
+              "archive_block": 9,
+              "sweep_hex_little_endian": "b0093d71b5c000"
+            },
+            {
+              "shots": 5000,
+              "misses": 263,
+              "observed_percent": "5.26",
+              "upper_fraction": "0.065893279690",
+              "upper_percent_rounded_up": "6.59",
+              "archive_block": 10,
+              "sweep_hex_little_endian": "4ff6c28e4a3f01"
+            }
+          ],
+          "max_block_upper_percent_rounded_up": "7.96"
+        }
+      }
+    }
+  ]
+}

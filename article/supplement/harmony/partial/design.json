@@ -1,0 +1,21 @@
+{
+  "measurement": "Distance 7, 30 rounds, SI1000, X and Z, records 25001 to 50000 in both. Same 51-member likelihood-pooled reconstruction as the full/half experiment. The local full-input replay is the accuracy and speed reference.",
+  "eligible_bits": 696,
+  "protected_bits": 744,
+  "percentages": [10, 20, 30],
+  "remove_counts_nearest": [70, 139, 209],
+  "member_seed": 20261208,
+  "masks": {
+    "sites": "Rank the 24 auxiliary spatial sites by the mean over time of summed original cross-sector joint-fault probabilities incident on each site. Remove weakly coupled sites first, all 29 times in increasing time order before the next site. Ties use x then y.",
+    "late": "Remove auxiliary bits in decreasing syndrome round, breaking ties with a fixed ordering of the 24 sites from PCG64 seed 20261209.",
+    "randA": "Randomly permute the canonical (t,x,y) list with NumPy PCG64 seed 1729.",
+    "randB": "Randomly permute the canonical (t,x,y) list with NumPy PCG64 seed 8675309."
+  },
+  "nesting": "Each policy takes prefixes of the same fixed order at the three budgets; a bit is a detector/time column held fixed for every shot.",
+  "near_six": "At most 6.5% observed error in each of X and Z separately. Also evaluate a strict at-most-6.0% target. All selections use likelihood pooling.",
+  "timing": "Three fresh single-threaded passes per basis, 1000 shots per pass, 200 per preparation, disjoint across passes. Rotation and direction of the interleaved arm order change by member/pass. Times include event selection plus the 51 matching, scoring, pooling and finalizing steps. Exclude graph setup, warmup and disk IO. Parallel runs for accuracy never contribute timing measurements.",
+  "selection": "Among eligible masks choose the one with the largest smaller-of-X-and-Z median of the three paired percent time savings, including the 0% baseline. For each rate use the same rule. If no nonzero policy qualifies, also time the policy with the lowest worse-of-X-and-Z error, prioritizing speed on an error tie.",
+  "confirmation": "Confirm full vs the chosen policy on another fixed disjoint stratified set of 5000 records per basis, 1000 per preparation. Positive time savings should repeat in both bases.",
+  "timing_sample_seed": 41991,
+  "uncertainty": "Report observed rates. Optional simultaneous upper error limits use n*KL(phat||u)=log(26/0.05) and require independent shots, allowing different fixed shot probabilities. The five preparation blocks are recorded separately."
+}

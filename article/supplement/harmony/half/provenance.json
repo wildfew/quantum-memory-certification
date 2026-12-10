@@ -1,0 +1,63 @@
+{
+  "source": "Google Quantum AI and Collaborators",
+  "use": "Unmodified files from the public archive. The new timing and decoding outputs are independent analyses.",
+  "doi": "10.5281/zenodo.13273331",
+  "url": "https://zenodo.org/records/13273331",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "upstream_file": "google_105Q_surface_code_d3_d5_d7.zip",
+  "upstream_bytes": 5716907033,
+  "upstream_md5": "21fa6ad35b395d838ebcdbc92e364a12",
+  "directory_entries": 9959,
+  "directory_entry_names_sha256": "93cfb59fd1d6aeaf20335c255ae576422665c750fa43a2e8ae593ac2b3c7a6a3",
+  "file_extensions": [
+    "b8",
+    "dem",
+    "json",
+    "md",
+    "png",
+    "stim"
+  ],
+  "harmony_si1000_filenames": {
+    "obs_flips_predicted.b8": 420,
+    "error_model.dem": 420
+  },
+  "willow_subset_sha256": "33e2d69b9db48be624d2a4751ba2a2b9a16951561fb49852c3005e2383ea2a4c",
+  "additional_single_matcher_members": {
+    "d3_at_q6_7/X/r30/decoding_results/correlated_matching_decoder_with_si1000_prior/obs_flips_predicted.b8": {
+      "bytes": 50000,
+      "sha256": "e9884675239b2c40f3f05dfd9fc164b78b93adf6a516ae6a598e0014e5dae697",
+      "upstream_crc32": "27ae974d"
+    },
+    "d3_at_q6_7/Z/r30/decoding_results/correlated_matching_decoder_with_si1000_prior/obs_flips_predicted.b8": {
+      "bytes": 50000,
+      "sha256": "da42d801eae407409b44ed14305610f7a0b8e814f1faba8fcca8820bce9522e2",
+      "upstream_crc32": "10b4f259"
+    },
+    "d5_at_q6_5/X/r30/decoding_results/correlated_matching_decoder_with_si1000_prior/obs_flips_predicted.b8": {
+      "bytes": 50000,
+      "sha256": "ee188b3f4ce97dd446e9e277c9f0b4bd19d5448bee040f72233a0f9eb28ecc75",
+      "upstream_crc32": "13af1596"
+    },
+    "d5_at_q6_5/Z/r30/decoding_results/correlated_matching_decoder_with_si1000_prior/obs_flips_predicted.b8": {
+      "bytes": 50000,
+      "sha256": "f207734cbeb6b94642bd48f3c168b9c4b1d2e1452b7c37b8f6b79c797ea76ac2",
+      "upstream_crc32": "4a7c629e"
+    },
+    "d7_at_q6_7/X/r30/decoding_results/correlated_matching_decoder_with_si1000_prior/obs_flips_predicted.b8": {
+      "bytes": 50000,
+      "sha256": "0f4815cc91c88ffc83a23d3503d965718cc376d431057d5b1b1a0c21d8fa03f4",
+      "upstream_crc32": "748f65e5"
+    },
+    "d7_at_q6_7/Z/r30/decoding_results/correlated_matching_decoder_with_si1000_prior/obs_flips_predicted.b8": {
+      "bytes": 50000,
+      "sha256": "107cc7a98a9a64e323d10a1539c93878b235e326dcd1d7e422ae6d20a7a1892e",
+      "upstream_crc32": "d128e1bd"
+    }
+  },
+  "references": [
+    "https://arxiv.org/html/2401.12434v3",
+    "https://www.nature.com/articles/s41586-024-08449-y",
+    "https://pypi.org/project/PyMatching/2.3.1/"
+  ]
+}

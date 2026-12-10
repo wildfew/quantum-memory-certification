@@ -1,0 +1,1448 @@
+{
+  "source_doi": "10.5281/zenodo.13273331",
+  "archive_rows_one_based": [
+    25001,
+    50000
+  ],
+  "platform": {
+    "cpu": "Apple M4",
+    "os": "macOS-15.2-arm64-arm-64bit",
+    "python": "3.10.9",
+    "numpy": "1.23.1",
+    "stim": "1.15.0",
+    "pymatching": "2.3.1"
+  },
+  "protocol": {
+    "fresh_sequential_processes": 2,
+    "paired_passes_per_process": 8,
+    "warmup_shots_per_path_per_file": 1000,
+    "method": "Ordinary matching without correlations. Full uses every detector and the supplied graphlike decomposition. Projected uses the manuscript retained bits and nominal group weights.",
+    "batch_time": "Elapsed from the same in-memory packed shots to the output array. Includes unpack/select/repack on the projected path. Excludes disk I/O, graph construction, and scoring.",
+    "aggregation": "Separate medians of 16 batch durations per path. Percent saved = 100*(1 - projected/full). Values of the perf_counter_ns clock are durations, in nanoseconds.",
+    "order": "Reverse configuration order between processes and alternate the first decoder within each process; the second process starts with the projected decoder."
+  },
+  "records": [
+    {
+      "check": {
+        "config": "d3_at_q6_7/X/r30",
+        "distance": 3,
+        "basis": "X",
+        "shots": 25000,
+        "misses": {
+          "full": 7962,
+          "projected": 7962
+        },
+        "disagreements": 0,
+        "first_ten_differing_archive_rows": [],
+        "prediction_sha256": {
+          "full": "123f0dbf243553b2d941ca7de329298bcb37ca27e20cfde8e40d4651ac8aaf65",
+          "projected": "123f0dbf243553b2d941ca7de329298bcb37ca27e20cfde8e40d4651ac8aaf65"
+        },
+        "input_sha256": "8b615da415871621bb4467fd22ebce4186353d1d2a995f57e47b18180ba04cd8",
+        "logical_labels_sha256": "f130a4cd3f7aebae3b4e60f527c9a5605fb387ff311a554445848c6d852960f6",
+        "graph_sizes": {
+          "full": {
+            "bits": 240,
+            "edges": 942
+          },
+          "projected": {
+            "bits": 124,
+            "edges": 487
+          }
+        },
+        "source_component_endpoint_counts": {
+          "1": 2104,
+          "2": 3444
+        },
+        "retained_graph_check": {
+          "full_retained_edges": 487,
+          "full_discarded_edges": 455,
+          "full_mixed_edges": 0,
+          "logical_labeled_retained_edges": 62,
+          "logical_labeled_discarded_edges": 0,
+          "logical_labeled_mixed_edges": 0,
+          "max_abs_retained_vs_projected_log_odds_weight_difference": 2.6645352591003757e-15
+        }
+      },
+      "summary": {
+        "median_batch_ms": {
+          "full": 72.130479,
+          "projected": 38.319334
+        },
+        "median_decode_only_ms": {
+          "full": 72.130396,
+          "projected": 34.35625
+        },
+        "time_saved_percent": 46.87497638827547,
+        "speedup": 1.8823521045538003
+      },
+      "timing_sessions": [
+        [
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 67214083,
+              "decode_ns": 67214000
+            },
+            "projected": {
+              "batch_ns": 36829250,
+              "decode_ns": 32674000
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 36106834,
+              "decode_ns": 32453542
+            },
+            "full": {
+              "batch_ns": 69960167,
+              "decode_ns": 69960042
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 81540334,
+              "decode_ns": 81540167
+            },
+            "projected": {
+              "batch_ns": 77397834,
+              "decode_ns": 62649584
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 47110375,
+              "decode_ns": 42239750
+            },
+            "full": {
+              "batch_ns": 78471625,
+              "decode_ns": 78471291
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 74819084,
+              "decode_ns": 74818917
+            },
+            "projected": {
+              "batch_ns": 39625917,
+              "decode_ns": 35215834
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 38790500,
+              "decode_ns": 35100000
+            },
+            "full": {
+              "batch_ns": 69798042,
+              "decode_ns": 69797792
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 71259875,
+              "decode_ns": 71259625
+            },
+            "projected": {
+              "batch_ns": 38136209,
+              "decode_ns": 34130625
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 37643709,
+              "decode_ns": 34002125
+            },
+            "full": {
+              "batch_ns": 78067916,
+              "decode_ns": 78067791
+            }
+          }
+        ],
+        [
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 39104792,
+              "decode_ns": 34755209
+            },
+            "full": {
+              "batch_ns": 70824625,
+              "decode_ns": 70824458
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 70537583,
+              "decode_ns": 70537500
+            },
+            "projected": {
+              "batch_ns": 38502459,
+              "decode_ns": 34581875
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 40414792,
+              "decode_ns": 36188750
+            },
+            "full": {
+              "batch_ns": 76882958,
+              "decode_ns": 76882792
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 70788667,
+              "decode_ns": 70788500
+            },
+            "projected": {
+              "batch_ns": 37979750,
+              "decode_ns": 33793417
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 37510792,
+              "decode_ns": 33697167
+            },
+            "full": {
+              "batch_ns": 72253750,
+              "decode_ns": 72253625
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 72007208,
+              "decode_ns": 72007167
+            },
+            "projected": {
+              "batch_ns": 37813542,
+              "decode_ns": 34046917
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 37563125,
+              "decode_ns": 33836916
+            },
+            "full": {
+              "batch_ns": 72909333,
+              "decode_ns": 72909250
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 75658417,
+              "decode_ns": 75658125
+            },
+            "projected": {
+              "batch_ns": 40056583,
+              "decode_ns": 36055875
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "check": {
+        "config": "d3_at_q6_7/Z/r30",
+        "distance": 3,
+        "basis": "Z",
+        "shots": 25000,
+        "misses": {
+          "full": 6356,
+          "projected": 6356
+        },
+        "disagreements": 0,
+        "first_ten_differing_archive_rows": [],
+        "prediction_sha256": {
+          "full": "91ace7aa63c9ad2b4b3c1167fb0eb620692f033c2e106aae06dcb1c08e391379",
+          "projected": "91ace7aa63c9ad2b4b3c1167fb0eb620692f033c2e106aae06dcb1c08e391379"
+        },
+        "input_sha256": "c3d2e83a3a696ca4427716e7592050caf68720114e06ea9b96d71f47343c2f09",
+        "logical_labels_sha256": "a6cbc21d6a5ca1488682bdc6d3bd3084a5a7a74fd5c8774f28e4800b7d732b9f",
+        "graph_sizes": {
+          "full": {
+            "bits": 240,
+            "edges": 942
+          },
+          "projected": {
+            "bits": 124,
+            "edges": 487
+          }
+        },
+        "source_component_endpoint_counts": {
+          "1": 2100,
+          "2": 3444
+        },
+        "retained_graph_check": {
+          "full_retained_edges": 487,
+          "full_discarded_edges": 455,
+          "full_mixed_edges": 0,
+          "logical_labeled_retained_edges": 62,
+          "logical_labeled_discarded_edges": 0,
+          "logical_labeled_mixed_edges": 0,
+          "max_abs_retained_vs_projected_log_odds_weight_difference": 2.6645352591003757e-15
+        }
+      },
+      "summary": {
+        "median_batch_ms": {
+          "full": 72.344521,
+          "projected": 40.197896
+        },
+        "median_decode_only_ms": {
+          "full": 72.3444585,
+          "projected": 36.2613545
+        },
+        "time_saved_percent": 44.43546595601898,
+        "speedup": 1.799709143981068
+      },
+      "timing_sessions": [
+        [
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 69149250,
+              "decode_ns": 69149167
+            },
+            "projected": {
+              "batch_ns": 38895292,
+              "decode_ns": 34975584
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 41110250,
+              "decode_ns": 37456166
+            },
+            "full": {
+              "batch_ns": 78645708,
+              "decode_ns": 78645417
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 78119500,
+              "decode_ns": 78119375
+            },
+            "projected": {
+              "batch_ns": 43087375,
+              "decode_ns": 38759875
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 42610250,
+              "decode_ns": 38998208
+            },
+            "full": {
+              "batch_ns": 68854084,
+              "decode_ns": 68853917
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 66152292,
+              "decode_ns": 66152125
+            },
+            "projected": {
+              "batch_ns": 37890042,
+              "decode_ns": 33884125
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 37326875,
+              "decode_ns": 33718334
+            },
+            "full": {
+              "batch_ns": 66611584,
+              "decode_ns": 66611500
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 66488791,
+              "decode_ns": 66488708
+            },
+            "projected": {
+              "batch_ns": 37797458,
+              "decode_ns": 34137250
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 40455292,
+              "decode_ns": 36583709
+            },
+            "full": {
+              "batch_ns": 72278375,
+              "decode_ns": 72278292
+            }
+          }
+        ],
+        [
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 39822916,
+              "decode_ns": 35854166
+            },
+            "full": {
+              "batch_ns": 71741125,
+              "decode_ns": 71740958
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 71466416,
+              "decode_ns": 71466375
+            },
+            "projected": {
+              "batch_ns": 42738709,
+              "decode_ns": 38838292
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 43236083,
+              "decode_ns": 38787375
+            },
+            "full": {
+              "batch_ns": 86382209,
+              "decode_ns": 86382125
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 73446834,
+              "decode_ns": 73446500
+            },
+            "projected": {
+              "batch_ns": 40777375,
+              "decode_ns": 36219250
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 39845334,
+              "decode_ns": 35838125
+            },
+            "full": {
+              "batch_ns": 72490417,
+              "decode_ns": 72490208
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 72410667,
+              "decode_ns": 72410625
+            },
+            "projected": {
+              "batch_ns": 40318250,
+              "decode_ns": 36380084
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 39908625,
+              "decode_ns": 36179959
+            },
+            "full": {
+              "batch_ns": 72950542,
+              "decode_ns": 72950458
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 72584667,
+              "decode_ns": 72584500
+            },
+            "projected": {
+              "batch_ns": 40077542,
+              "decode_ns": 36303459
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "check": {
+        "config": "d5_at_q6_5/X/r30",
+        "distance": 5,
+        "basis": "X",
+        "shots": 25000,
+        "misses": {
+          "full": 4568,
+          "projected": 4568
+        },
+        "disagreements": 0,
+        "first_ten_differing_archive_rows": [],
+        "prediction_sha256": {
+          "full": "cfd7f5523788dc2272352523884101f01d73b08c71043f10466963f33fc9cf48",
+          "projected": "cfd7f5523788dc2272352523884101f01d73b08c71043f10466963f33fc9cf48"
+        },
+        "input_sha256": "3ae5fb2f6e043f707bd912b0617196d9d7e2fc6ead886f959ba0a33faf0d626b",
+        "logical_labels_sha256": "eaf746e08057a43743ec0db6efe3ee32027303bebef9c6376946fc48454df447",
+        "graph_sizes": {
+          "full": {
+            "bits": 720,
+            "edges": 3302
+          },
+          "projected": {
+            "bits": 372,
+            "edges": 1701
+          }
+        },
+        "source_component_endpoint_counts": {
+          "1": 4104,
+          "2": 16352
+        },
+        "retained_graph_check": {
+          "full_retained_edges": 1701,
+          "full_discarded_edges": 1601,
+          "full_mixed_edges": 0,
+          "logical_labeled_retained_edges": 93,
+          "logical_labeled_discarded_edges": 0,
+          "logical_labeled_mixed_edges": 0,
+          "max_abs_retained_vs_projected_log_odds_weight_difference": 3.552713678800501e-15
+        }
+      },
+      "summary": {
+        "median_batch_ms": {
+          "full": 323.7486665,
+          "projected": 161.9604165
+        },
+        "median_decode_only_ms": {
+          "full": 323.7484585,
+          "projected": 150.4494375
+        },
+        "time_saved_percent": 49.973410469630466,
+        "speedup": 1.9989369840870963
+      },
+      "timing_sessions": [
+        [
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 327486917,
+              "decode_ns": 327486792
+            },
+            "projected": {
+              "batch_ns": 162453875,
+              "decode_ns": 149986625
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 156964292,
+              "decode_ns": 146703083
+            },
+            "full": {
+              "batch_ns": 311427292,
+              "decode_ns": 311427083
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 329120500,
+              "decode_ns": 329120416
+            },
+            "projected": {
+              "batch_ns": 158891833,
+              "decode_ns": 148486958
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 159110000,
+              "decode_ns": 148897792
+            },
+            "full": {
+              "batch_ns": 314873250,
+              "decode_ns": 314873083
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 306162500,
+              "decode_ns": 306162417
+            },
+            "projected": {
+              "batch_ns": 161823458,
+              "decode_ns": 151349708
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 168753167,
+              "decode_ns": 158566709
+            },
+            "full": {
+              "batch_ns": 320010416,
+              "decode_ns": 320010125
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 318395750,
+              "decode_ns": 318395625
+            },
+            "projected": {
+              "batch_ns": 156985041,
+              "decode_ns": 146544458
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 151787833,
+              "decode_ns": 141548791
+            },
+            "full": {
+              "batch_ns": 310090625,
+              "decode_ns": 310090416
+            }
+          }
+        ],
+        [
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 162097375,
+              "decode_ns": 150873250
+            },
+            "full": {
+              "batch_ns": 331701667,
+              "decode_ns": 331701167
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 337294625,
+              "decode_ns": 337294458
+            },
+            "projected": {
+              "batch_ns": 164867875,
+              "decode_ns": 153684625
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 162655959,
+              "decode_ns": 151582667
+            },
+            "full": {
+              "batch_ns": 310702917,
+              "decode_ns": 310702750
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 319664458,
+              "decode_ns": 319664417
+            },
+            "projected": {
+              "batch_ns": 163096959,
+              "decode_ns": 151997250
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 161108000,
+              "decode_ns": 150025625
+            },
+            "full": {
+              "batch_ns": 338728292,
+              "decode_ns": 338728167
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 331508916,
+              "decode_ns": 331508833
+            },
+            "projected": {
+              "batch_ns": 158399584,
+              "decode_ns": 147398417
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 164045708,
+              "decode_ns": 153361167
+            },
+            "full": {
+              "batch_ns": 330711292,
+              "decode_ns": 330711083
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 331164250,
+              "decode_ns": 331164084
+            },
+            "projected": {
+              "batch_ns": 174156083,
+              "decode_ns": 162947958
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "check": {
+        "config": "d5_at_q6_5/Z/r30",
+        "distance": 5,
+        "basis": "Z",
+        "shots": 25000,
+        "misses": {
+          "full": 4029,
+          "projected": 4029
+        },
+        "disagreements": 0,
+        "first_ten_differing_archive_rows": [],
+        "prediction_sha256": {
+          "full": "a30ad1feb8a8c957886e4efe7f960590917416f5f57f1af566695889757e9557",
+          "projected": "a30ad1feb8a8c957886e4efe7f960590917416f5f57f1af566695889757e9557"
+        },
+        "input_sha256": "35465e2bd6b8a328c9d6af4afa7ff17a928491bcf126adbc3d567113a29bb418",
+        "logical_labels_sha256": "3f0babfd4284ccc4e4f5bc5bc57b639241ec1aaa0b8972301c97d7baba0c7157",
+        "graph_sizes": {
+          "full": {
+            "bits": 720,
+            "edges": 3302
+          },
+          "projected": {
+            "bits": 372,
+            "edges": 1701
+          }
+        },
+        "source_component_endpoint_counts": {
+          "1": 4100,
+          "2": 16352
+        },
+        "retained_graph_check": {
+          "full_retained_edges": 1701,
+          "full_discarded_edges": 1601,
+          "full_mixed_edges": 0,
+          "logical_labeled_retained_edges": 93,
+          "logical_labeled_discarded_edges": 0,
+          "logical_labeled_mixed_edges": 0,
+          "max_abs_retained_vs_projected_log_odds_weight_difference": 3.552713678800501e-15
+        }
+      },
+      "summary": {
+        "median_batch_ms": {
+          "full": 326.0870415,
+          "projected": 176.700771
+        },
+        "median_decode_only_ms": {
+          "full": 326.086854,
+          "projected": 165.900354
+        },
+        "time_saved_percent": 45.811777681450735,
+        "speedup": 1.845419460563644
+      },
+      "timing_sessions": [
+        [
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 305538083,
+              "decode_ns": 305537958
+            },
+            "projected": {
+              "batch_ns": 170782333,
+              "decode_ns": 159408958
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 175866583,
+              "decode_ns": 165646416
+            },
+            "full": {
+              "batch_ns": 321813958,
+              "decode_ns": 321813708
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 311242250,
+              "decode_ns": 311242083
+            },
+            "projected": {
+              "batch_ns": 168631416,
+              "decode_ns": 158270958
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 168031625,
+              "decode_ns": 157922291
+            },
+            "full": {
+              "batch_ns": 312318583,
+              "decode_ns": 312318375
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 320903458,
+              "decode_ns": 320903333
+            },
+            "projected": {
+              "batch_ns": 177304250,
+              "decode_ns": 166726416
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 173949208,
+              "decode_ns": 163519458
+            },
+            "full": {
+              "batch_ns": 314290250,
+              "decode_ns": 314290125
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 307754125,
+              "decode_ns": 307754000
+            },
+            "projected": {
+              "batch_ns": 168926708,
+              "decode_ns": 158743875
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 171395917,
+              "decode_ns": 161240583
+            },
+            "full": {
+              "batch_ns": 321502625,
+              "decode_ns": 321502500
+            }
+          }
+        ],
+        [
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 176097292,
+              "decode_ns": 164640875
+            },
+            "full": {
+              "batch_ns": 330460500,
+              "decode_ns": 330459833
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 330478708,
+              "decode_ns": 330478500
+            },
+            "projected": {
+              "batch_ns": 182078708,
+              "decode_ns": 170942458
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 184285459,
+              "decode_ns": 173143667
+            },
+            "full": {
+              "batch_ns": 331170292,
+              "decode_ns": 331170042
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 330360125,
+              "decode_ns": 330360000
+            },
+            "projected": {
+              "batch_ns": 180388750,
+              "decode_ns": 169399167
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 181252583,
+              "decode_ns": 170500875
+            },
+            "full": {
+              "batch_ns": 336613042,
+              "decode_ns": 336612792
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 332023542,
+              "decode_ns": 332023334
+            },
+            "projected": {
+              "batch_ns": 179200541,
+              "decode_ns": 166860000
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 180869583,
+              "decode_ns": 169431708
+            },
+            "full": {
+              "batch_ns": 332116708,
+              "decode_ns": 332116583
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 336827917,
+              "decode_ns": 336827750
+            },
+            "projected": {
+              "batch_ns": 177368458,
+              "decode_ns": 166154292
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "check": {
+        "config": "d7_at_q6_7/X/r30",
+        "distance": 7,
+        "basis": "X",
+        "shots": 25000,
+        "misses": {
+          "full": 2959,
+          "projected": 2959
+        },
+        "disagreements": 0,
+        "first_ten_differing_archive_rows": [],
+        "prediction_sha256": {
+          "full": "2a562a2ed7c15084b8fdef0a594bdcf69958592fe976f7dba2102e491b071ef0",
+          "projected": "2a562a2ed7c15084b8fdef0a594bdcf69958592fe976f7dba2102e491b071ef0"
+        },
+        "input_sha256": "89afde8cfb66705a3592c4a058bb87b118377b0b8ce167d855f1c679929a7f23",
+        "logical_labels_sha256": "ec5664612370e55a729928c45a0352add7a359797c0e1641dee65587e6b9db9b",
+        "graph_sizes": {
+          "full": {
+            "bits": 1440,
+            "edges": 7078
+          },
+          "projected": {
+            "bits": 744,
+            "edges": 3643
+          }
+        },
+        "source_component_endpoint_counts": {
+          "1": 6216,
+          "2": 38500
+        },
+        "retained_graph_check": {
+          "full_retained_edges": 3643,
+          "full_discarded_edges": 3435,
+          "full_mixed_edges": 0,
+          "logical_labeled_retained_edges": 124,
+          "logical_labeled_discarded_edges": 0,
+          "logical_labeled_mixed_edges": 0,
+          "max_abs_retained_vs_projected_log_odds_weight_difference": 3.552713678800501e-15
+        }
+      },
+      "summary": {
+        "median_batch_ms": {
+          "full": 806.670146,
+          "projected": 397.5509375
+        },
+        "median_decode_only_ms": {
+          "full": 806.6699795,
+          "projected": 375.7246875
+        },
+        "time_saved_percent": 50.71703849816205,
+        "speedup": 2.0290988396927125
+      },
+      "timing_sessions": [
+        [
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 788821000,
+              "decode_ns": 788820875
+            },
+            "projected": {
+              "batch_ns": 408277917,
+              "decode_ns": 381525000
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 405105333,
+              "decode_ns": 383748792
+            },
+            "full": {
+              "batch_ns": 788119292,
+              "decode_ns": 788119209
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 809153292,
+              "decode_ns": 809153042
+            },
+            "projected": {
+              "batch_ns": 389063625,
+              "decode_ns": 366853958
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 398094958,
+              "decode_ns": 376824833
+            },
+            "full": {
+              "batch_ns": 801393583,
+              "decode_ns": 801393417
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 811294917,
+              "decode_ns": 811294792
+            },
+            "projected": {
+              "batch_ns": 408097958,
+              "decode_ns": 386822667
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 382766292,
+              "decode_ns": 361555125
+            },
+            "full": {
+              "batch_ns": 818906250,
+              "decode_ns": 818906042
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 794918375,
+              "decode_ns": 794918250
+            },
+            "projected": {
+              "batch_ns": 415585917,
+              "decode_ns": 393256583
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 392524500,
+              "decode_ns": 371596333
+            },
+            "full": {
+              "batch_ns": 814895125,
+              "decode_ns": 814894833
+            }
+          }
+        ],
+        [
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 399935333,
+              "decode_ns": 376383167
+            },
+            "full": {
+              "batch_ns": 814786750,
+              "decode_ns": 814786208
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 798799292,
+              "decode_ns": 798799167
+            },
+            "projected": {
+              "batch_ns": 395621584,
+              "decode_ns": 373435917
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 399111792,
+              "decode_ns": 377551084
+            },
+            "full": {
+              "batch_ns": 814750833,
+              "decode_ns": 814750542
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 786291083,
+              "decode_ns": 786290917
+            },
+            "projected": {
+              "batch_ns": 399912375,
+              "decode_ns": 378432625
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 396462000,
+              "decode_ns": 375066208
+            },
+            "full": {
+              "batch_ns": 790372000,
+              "decode_ns": 790371750
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 814468708,
+              "decode_ns": 814468583
+            },
+            "projected": {
+              "batch_ns": 395214333,
+              "decode_ns": 373699375
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 393030292,
+              "decode_ns": 371402208
+            },
+            "full": {
+              "batch_ns": 810351917,
+              "decode_ns": 810351625
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 804187000,
+              "decode_ns": 804186917
+            },
+            "projected": {
+              "batch_ns": 397006917,
+              "decode_ns": 374888875
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "check": {
+        "config": "d7_at_q6_7/Z/r30",
+        "distance": 7,
+        "basis": "Z",
+        "shots": 25000,
+        "misses": {
+          "full": 2989,
+          "projected": 2989
+        },
+        "disagreements": 0,
+        "first_ten_differing_archive_rows": [],
+        "prediction_sha256": {
+          "full": "f13290f1934d6a17007b81b40f96ba8cd3136c100cf7e7af8dd1a4c26b4272ce",
+          "projected": "f13290f1934d6a17007b81b40f96ba8cd3136c100cf7e7af8dd1a4c26b4272ce"
+        },
+        "input_sha256": "05ff999c6996f28bfc03e483849f42d1f06b889165f2444c19ccc20350de71ab",
+        "logical_labels_sha256": "0433993a8ea7054b68b29affd86de4ca88f4d27bc1051b9b637de26cb3d46f50",
+        "graph_sizes": {
+          "full": {
+            "bits": 1440,
+            "edges": 7078
+          },
+          "projected": {
+            "bits": 744,
+            "edges": 3643
+          }
+        },
+        "source_component_endpoint_counts": {
+          "1": 6212,
+          "2": 38500
+        },
+        "retained_graph_check": {
+          "full_retained_edges": 3643,
+          "full_discarded_edges": 3435,
+          "full_mixed_edges": 0,
+          "logical_labeled_retained_edges": 124,
+          "logical_labeled_discarded_edges": 0,
+          "logical_labeled_mixed_edges": 0,
+          "max_abs_retained_vs_projected_log_odds_weight_difference": 3.552713678800501e-15
+        }
+      },
+      "summary": {
+        "median_batch_ms": {
+          "full": 815.5097505,
+          "projected": 425.9776875
+        },
+        "median_decode_only_ms": {
+          "full": 815.5095625,
+          "projected": 402.803958
+        },
+        "time_saved_percent": 47.7654697275137,
+        "speedup": 1.9144424096156445
+      },
+      "timing_sessions": [
+        [
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 798165041,
+              "decode_ns": 798164958
+            },
+            "projected": {
+              "batch_ns": 425568917,
+              "decode_ns": 403785083
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 409344083,
+              "decode_ns": 388111708
+            },
+            "full": {
+              "batch_ns": 816460167,
+              "decode_ns": 816459958
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 789155625,
+              "decode_ns": 789155500
+            },
+            "projected": {
+              "batch_ns": 427498542,
+              "decode_ns": 403131083
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 426219083,
+              "decode_ns": 401636208
+            },
+            "full": {
+              "batch_ns": 807736083,
+              "decode_ns": 807735958
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 849161833,
+              "decode_ns": 849161750
+            },
+            "projected": {
+              "batch_ns": 487327500,
+              "decode_ns": 460682291
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 456030500,
+              "decode_ns": 427346125
+            },
+            "full": {
+              "batch_ns": 866005791,
+              "decode_ns": 866005541
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 795644125,
+              "decode_ns": 795643875
+            },
+            "projected": {
+              "batch_ns": 420783250,
+              "decode_ns": 397789416
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 429376416,
+              "decode_ns": 408006500
+            },
+            "full": {
+              "batch_ns": 792898041,
+              "decode_ns": 792897833
+            }
+          }
+        ],
+        [
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 426389834,
+              "decode_ns": 400635542
+            },
+            "full": {
+              "batch_ns": 828392959,
+              "decode_ns": 828392667
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 818096500,
+              "decode_ns": 818096250
+            },
+            "projected": {
+              "batch_ns": 421801625,
+              "decode_ns": 400226666
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 425736292,
+              "decode_ns": 404224792
+            },
+            "full": {
+              "batch_ns": 805866417,
+              "decode_ns": 805866167
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 832209250,
+              "decode_ns": 832209041
+            },
+            "projected": {
+              "batch_ns": 423574083,
+              "decode_ns": 402476833
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 416854708,
+              "decode_ns": 395783917
+            },
+            "full": {
+              "batch_ns": 828095500,
+              "decode_ns": 828095334
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 814559334,
+              "decode_ns": 814559167
+            },
+            "projected": {
+              "batch_ns": 432773042,
+              "decode_ns": 411032292
+            }
+          },
+          {
+            "first": "projected",
+            "projected": {
+              "batch_ns": 416384125,
+              "decode_ns": 394759708
+            },
+            "full": {
+              "batch_ns": 838876458,
+              "decode_ns": 838876250
+            }
+          },
+          {
+            "first": "full",
+            "full": {
+              "batch_ns": 795947916,
+              "decode_ns": 795947833
+            },
+            "projected": {
+              "batch_ns": 431255583,
+              "decode_ns": 409575583
+            }
+          }
+        ]
+      ]
+    }
+  ]
+}

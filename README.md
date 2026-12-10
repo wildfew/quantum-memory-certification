@@ -1,3 +1,21 @@
+# Quantum memory certification with one and two local probes
+
+Qiwei Zhang and Weijian Liu
+
+The current manuscript and reproducibility materials are in [`article/`](article/README.md).
+
+- [Manuscript (PDF)](article/PAPER_A.pdf)
+- [Manuscript (Markdown)](article/PAPER_A.md)
+- [Reproducibility package (ZIP)](https://github.com/wildfew/quantum-memory-certification/releases/download/v1.0.1/QEC-reproducibility.zip)
+- [Citation metadata](CITATION.cff)
+
+## Earlier preprint and repository files
+
+The original source snapshots are available at [v1.0.0](https://github.com/wildfew/quantum-memory-certification/tree/v1.0.0) and [v1.0.1](https://github.com/wildfew/quantum-memory-certification/tree/v1.0.1).
+
+<details>
+<summary>Read the v1.0.1 documentation</summary>
+
 # Limits of quantum memory certification from local error statistics
 
 ## [Read the paper (PDF)](quantum-memory-certification.pdf)
@@ -25,3 +43,5 @@ Use the [reproduction guide](REPRODUCING.md) for full numerical replay, decoder 
 ## Cite the paper
 
 The [v1.0.1 release](https://github.com/wildfew/quantum-memory-certification/releases/tag/v1.0.1) contains the revised manuscript and reproduction files. The Zenodo [DOI 10.5281/zenodo.24866628](https://doi.org/10.5281/zenodo.24866628) identifies the archived v1.0.0 preprint. Use **Cite this repository** on GitHub or [CITATION.cff](CITATION.cff) for its citation metadata.
+
+</details>

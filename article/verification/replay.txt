@@ -1,0 +1,301 @@
+Numerical replay on Windows, CPython 3.10.9, 2026-12-10
+python -B code/reproduce.py --full --jobs 3
+The log below records the numerical and software checks. Temporary paths have been shortened. The manuscript check was repeated after copyediting and is reported first. Harmony timing values are archived measurements. The replay checks the recorded results and does not benchmark the native decoder again.
+
+Roadmap II-VI, monotonic appendices A-I, all subsections, 4 theorems (including parts 2(a) and 2(b)), 7 propositions, 2 lemmas, 3 corollaries, 7 figures, 9 tables, 111 display equations, 46 tags, 434 internal links and 55 ordered references verified.
+2947 expressions rendered with KaTeX with no errors.
+
++ checks/test_half_weight.py -v
+test_binomial (__main__.HalfWeight) ... ok
+test_mixed_caps (__main__.HalfWeight) ... ok
+test_nominal (__main__.HalfWeight) ... ok
+test_records (__main__.HalfWeight) ... ok
+test_ties (__main__.HalfWeight) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.093s
+
+OK
++ checks/test_willow_revision.py -v
+test_detector_only_cuts (__main__.WillowRevision) ... ok
+test_kl_endpoints_are_outward (__main__.WillowRevision) ... ok
+test_labeled_endpoints (__main__.WillowRevision) ... ok
+test_overlapping_event_union_against_all_assignments (__main__.WillowRevision) ... ok
+test_preparation_records (__main__.WillowRevision) ... ok
+test_projection_timing_table (__main__.WillowRevision) ... ok
+test_table_and_paired_decoders (__main__.WillowRevision) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.424s
+
+OK
++ test_short_graph.py
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.048s
+
+OK
++ willow_observations.py --inputs <scratch>/inputs --verify results
+Verified six fixed-decoder comparisons and 50 preparation blocks.
++ run_willow_validation.py --inputs <scratch>/inputs --verify results
+Rebuilt 108 labeled limits and 12 detector-only witnesses across six configurations.
+Independent native Stim replay agrees on matching and Harmony counts and cut bounds.
++ benchmark_willow_projection.py --inputs <scratch>/inputs
+Verified 150,000 paired predictions, 6 graph comparisons, and the archived timing summaries.
++ plot_willow.py results/willow_v8_results.json <scratch>/figure5.png
++ run_willow_weighted_records.py --inputs <scratch>/inputs --verify results/willow_weighted_records.json
+d3_at_q6_7/X/r30: five heldout blocks and two pooled contrasts
+d3_at_q6_7/Z/r30: five heldout blocks and two pooled contrasts
+d5_at_q6_5/X/r30: five heldout blocks and two pooled contrasts
+d5_at_q6_5/Z/r30: five heldout blocks and two pooled contrasts
+d7_at_q6_7/X/r30: five heldout blocks and two pooled contrasts
+d7_at_q6_7/Z/r30: five heldout blocks and two pooled contrasts
+Verified results\willow_weighted_records.json
++ run_scheme1.py --inputs <scratch>/inputs --verify results/willow_short_cycles.json --jobs 3
+d3_at_q6_7/X/r30 3 183 36 0.01979330841855791
+d3_at_q6_7/X/r30 4 1072 192 0.051524583559552896
+d3_at_q6_7/X/r30 5 4568 774 0.007613357677630625
+d3_at_q6_7/Z/r30 3 183 36 0.0201574318343775
+d3_at_q6_7/Z/r30 4 1072 188 0.04842848885424766
+d3_at_q6_7/X/r30 6 18910 2884 0.008029229404037322
+d3_at_q6_7/Z/r30 5 4568 776 0.007572553290451832
+d3_at_q6_7/Z/r30 6 18910 2956 0.007633923832129159
+d3_at_q6_7/X/r30 7 76066 10109 0.001682257823313449
+d3_at_q6_7/Z/r30 7 76066 10677 0.0016219078550444835
+d7_at_q6_7/X/r30 7 78874 7192 0.0009349960219537664
+d5_at_q6_5/X/r30 5 3820 642 0.004458780534460213
+d5_at_q6_5/X/r30 6 51152 6787 0.017752949982007053
+d5_at_q6_5/Z/r30 5 3820 642 0.004500178292891748
+d5_at_q6_5/Z/r30 6 51152 6837 0.017555183013062407
+d7_at_q6_7/X/r30 8 1684318 94809 0.0047973563314482786
+d5_at_q6_5/X/r30 7 450840 48010 0.007966341625638978
+d5_at_q6_5/Z/r30 7 450840 48710 0.008008417338223502
+d5_at_q6_5/X/r30 8 3408830 281901 0.011655630062831447
+d5_at_q6_5/Z/r30 8 3408830 287985 0.011544070157589171
+d7_at_q6_7/X/r30 9 22178194 792989 0.003892386178591692
+d7_at_q6_7/Z/r30 7 78874 7558 0.0009411997722883246
+d7_at_q6_7/Z/r30 8 1684318 99892 0.004766097532800459
+d5_at_q6_5/X/r30 9 23973466 1499097 0.005131055574319258
+d5_at_q6_5/Z/r30 9 23973466 1542756 0.005128854448913041
+d7_at_q6_7/Z/r30 9 22178194 840798 0.0038837101815806917
+Verified six nominal short-cycle sums and strict tails.
++ check.py --results measured --repeat repeat
+{
+  "willow": {
+    "X": {
+      "rescored_all_shots": 25000,
+      "repeat_subset_matched": 500,
+      "independent_timing_arithmetic": true
+    },
+    "Z": {
+      "rescored_all_shots": 25000,
+      "repeat_subset_matched": 500,
+      "independent_timing_arithmetic": true
+    }
+  }
+}
++ verify.py results ../inputs/willow_subset.zip
+{
+  "decoder_shot_rows_rescored": 800000,
+  "arms_per_basis": 13,
+  "paired_timing_summaries_recomputed": 26,
+  "selection_and_two_half_replication_checked": true,
+  "primary_choice": "sites10",
+  "fastest_meeting_criterion_in_both_halves": "full"
+}
++ -m unittest discover -s checks -v
+test_example (test_adaptive.Screening) ... ok
+test_prefix (test_adaptive.Screening) ... ok
+test_edge_contrasts (test_article_results.ArticleChecks) ... ok
+test_optimal_risks (test_article_results.ArticleChecks) ... ok
+test_scope (test_article_results.ArticleChecks) ... ok
+test_blanket_bound_can_be_tight (test_gibbs.GibbsTests) ... ok
+test_local_resampling_identity_and_bounds (test_gibbs.GibbsTests) ... ok
+test_one_site_odds_and_fault_domination (test_gibbs.GibbsTests) ... ok
+test_proper_marginals_can_hide_a_higher_order_interaction (test_gibbs.GibbsTests) ... ok
+test_binomial (test_half_weight.HalfWeight) ... ok
+test_mixed_caps (test_half_weight.HalfWeight) ... ok
+test_nominal (test_half_weight.HalfWeight) ... ok
+test_records (test_half_weight.HalfWeight) ... ok
+test_ties (test_half_weight.HalfWeight) ... ok
+test_lattice (test_local_patch.LocalTest) ... ok
+test_probe_and_endpoint (test_local_patch.LocalTest) ... ok
+test_segments (test_local_patch.LocalTest) ... ok
+test_expansion (test_order.OrderTests) ... ok
+test_fold (test_order.OrderTests) ... ok
+test_moments (test_order.OrderTests) ... ok
+test_shot (test_order.OrderTests) ... ok
+test_conservative_upper_bound (test_pair_audit.PairAuditTest) ... ok
+test_exact_scalar_mean_on_uneven_blocks (test_pair_audit.PairAuditTest) ... ok
+test_five_qubit_mask_joint_constraints (test_pair_audit.PairAuditTest) ... ok
+test_product_plan_and_cli (test_pair_audit.PairAuditTest) ... ok
+test_product_score_and_range (test_pair_audit.PairAuditTest) ... ok
+test_six_state_effect_including_coherences (test_pair_audit.PairAuditTest) ... ok
+test_stream_and_pair_plan (test_pair_audit.PairAuditTest) ... ok
+test_three_checks (test_pair_signs.SignedSupport) ... ok
+test_bad_inputs (test_patch_audit.PatchAuditTests) ... ok
+test_binomial_coverage_and_reference_quantile (test_patch_audit.PatchAuditTests) ... ok
+test_distance_three_geometry_and_exact_row_probabilities (test_patch_audit.PatchAuditTests) ... ok
+test_sector_bits_correction_and_early_stop (test_patch_audit.PatchAuditTests) ... ok
+test_worked_example_and_column_coupling (test_patch_audit.PatchAuditTests) ... ok
+test_detector_only_cuts (test_willow_revision.WillowRevision) ... ok
+test_kl_endpoints_are_outward (test_willow_revision.WillowRevision) ... ok
+test_labeled_endpoints (test_willow_revision.WillowRevision) ... ok
+test_overlapping_event_union_against_all_assignments (test_willow_revision.WillowRevision) ... ok
+test_preparation_records (test_willow_revision.WillowRevision) ... ok
+test_projection_timing_table (test_willow_revision.WillowRevision) ... ok
+test_table_and_paired_decoders (test_willow_revision.WillowRevision) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 2.688s
+
+OK
++ -m unittest discover -s certificates -v
+test_css_checks_and_rank (test_finite_surface.GeometryTests) ... ok
+test_short_span_by_exhaustion (test_finite_surface.GeometryTests) ... ok
+test_shortest_path_sampling (test_finite_surface.GeometryTests) ... ok
+test_walk_bound_and_segment_enumeration (test_finite_surface.GeometryTests) ... ok
+test_iid_orbit_bias (test_finite_surface.ProbabilityTests) ... ok
+test_malignant_counts_against_smaller_codes (test_finite_surface.ProbabilityTests) ... ok
+test_packing_uses_alphabet_specific_budgets (test_finite_surface.ProbabilityTests) ... ok
+test_witness_rejects_repeated_edges_and_duplicate_budgets (test_finite_surface.ProbabilityTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.539s
+
+OK
++ theory/check_finite.py
+Exact rational check (d=61) 92.4081797567207 6.355886248497857e-05 4.345894216901631e-28
++ theory/check_single_probe.py
+test_bulk_fault_requires_four_edges_without_nearby_syndrome (__main__.OneProbe) ... ok
+test_geometry_and_observation_law (__main__.OneProbe) ... ok
+test_private_layer_domination (__main__.OneProbe) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.048s
+
+OK
++ theory/check_pinned.py
+test_actual_slot_compensation (__main__.PinnedMoments) ... ok
+test_pointwise_telescope (__main__.PinnedMoments) ... ok
+test_retained_mass_and_factorization (__main__.PinnedMoments) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.356s
+
+OK
++ theory/check_spacetime.py
+Repeated-round path bound 7.490733477529314e-07
+All contiguous intervals 6000120000000 0.7785930504670198 0.6287430503193222
++ theory/check_interpolation.py
+Signed interpolation verified 3 1 8 8
+Signed interpolation verified 5 2 270 231
+Signed interpolation verified 7 2 1490 975
++ theory/check_walls.py
+Shortest slab traversals, periodic tile gluing, planar duality and rational compensation passed.
++ theory/check_rotated_screening.py
+Nearest-neighbor incidences checked: 740
+Screened restrictions of straight logical paths checked: 38,520
+Logical paths extracted from sampled site crossings: 629
+Screened restrictions of those extracted paths checked: 43,560
++ theory/check_toric.py
+Cubical cutset extraction, dual pairings, neighbourhood counts and local cleaning passed.
++ theory/check_cross.py
+Exact moments, slab probability, and all small lane choices passed.
++ theory/check_pair_scales.py
+Finite pair lower bound, private-layer signs and conditional parity sandwich passed.
++ pairs/pair_stabilizers.py --lattice 11 13 17 21 25
+d=11, 26 isolated two-check modes, positive weight <= 8, positive mass <= 20/8, at most 28 sites per correction
+d=13, 56 isolated two-check modes, positive weight <= 8, positive mass <= 20/8, at most 28 sites per correction
+d=17, 140 isolated two-check modes, positive weight <= 8, positive mass <= 20/8, at most 28 sites per correction
+d=21, 256 isolated two-check modes, positive weight <= 8, positive mass <= 20/8, at most 28 sites per correction
+d=25, 404 isolated two-check modes, positive weight <= 8, positive mass <= 20/8, at most 28 sites per correction
++ pairs/pair_stabilizers.py 11
+d=11, columns=2/3, 246 terms, positive weight 8, positive mass 269/8
+d=11, columns=3/4, 246 terms, positive weight 8, positive mass 269/8
+d=11, columns=4/5, 246 terms, positive weight 8, positive mass 269/8
+d=11, columns=5/6, 246 terms, positive weight 8, positive mass 269/8
+d=11, columns=6/7, 246 terms, positive weight 8, positive mass 269/8
+d=11, columns=7/8, 246 terms, positive weight 8, positive mass 269/8
++ gibbs_example.py
+{'conditional_cap': 0.014591658350308201, 'path_factor': 0.7194683501365845, 'null_rejection_upper': 0.003965084420448898, 'false_acceptance_upper': 0.013500254375829591, 'block_upper_if_accepted': 5.3094486639993535e-14, 'total_site_probes': 1612900000}
++ adaptive.py
+{'n': 1000, 'd': 200, 'shots': 100000, 'levels': (16, 32, 64, 128, 256), 'thresholds': (1, 2, 4, 7, 14), 'reference_alarm': 1.1985525214109255e-07, 'expected_queries': 19.542638200483978, 'min_detection': 0.7242136614274196, 'any_alarm_union_bound': 0.011985525214109257, 'no_alarm_upper95': 4.136469058093048e-05}
++ certificates/finite_surface.py --verify certificates/finite_surface.json
+d= 7 k=2: packing   143, geometry      678, [2.7407e+08,3.4957e+09] [2.123e+06,3.5099e+07] [6691.5,3.6551e+05] [36.212,5492.3]
+d= 7 k=3: packing  1396, geometry    13546, [8918.3,7.1584e+05] [690.85,71875] [21.775,7484.7] [1.1784,1124.7]
+d= 7 k=4: packing 18311, geometry   185184, [1.174,65.241] [1,65.506] [1,68.214] [1,102.5]
+d= 9 k=2: packing   135, geometry     1254, [2.9046e+11,1.1571e+16] [2.9018e+08,1.157e+13] [2.8735e+05,1.1552e+10] [257.72,1.1386e+07]
+d= 9 k=3: packing   985, geometry    15266, [7.0643e+06,1.6154e+12] [70575,1.6152e+10] [698.87,1.6128e+08] [6.268,1.5896e+06]
+d= 9 k=4: packing  8599, geometry   782054, [205.57,5.517e+08] [20.537,5.5162e+07] [2.0337,5.508e+06] [1,5.429e+05]
+d=11 k=2: packing   126, geometry     2006, [2.2214e+15,9.9181e+20] [2.2183e+11,9.9153e+16] [2.1874e+07,9.8875e+12] [1277.2,9.6247e+08]
+d=11 k=3: packing   771, geometry    26690, [4.531e+10,1.6205e+17] [4.5247e+07,1.6201e+14] [44617,1.6155e+11] [21.53,1.5726e+08]
+d=11 k=4: packing  5288, geometry  1831918, [1.0359e+06,7.4152e+13] [10344,7.4131e+11] [102,7.3923e+09] [1,7.1958e+07]
+d=13 k=2: packing   129, geometry     2934, [1.9068e+19,8.2837e+25] [1.9033e+14,8.2799e+20] [1.8688e+09,8.2427e+15] [5326.2,7.8962e+10]
+d=13 k=3: packing   656, geometry    41266, [3.2321e+14,1.4983e+22] [3.2263e+10,1.4976e+18] [3.1677e+06,1.4909e+14] [53.423,1.4282e+10]
+d=13 k=4: packing  3656, geometry  1577542, [6.0044e+09,3.8185e+18] [5.9935e+06,3.8168e+15] [5884.7,3.7996e+12] [1,3.6399e+09]
++ certificates/joint.py
+d=5: W2 >= 2.22222222e-08  joint <= 1.22566765e-08  ratio >= 1.8130708  t=3
+d=7: W2 >= 1.58888889e-07  joint <= 1.33650644e-10  ratio >= 1188.83744  t=4
+d=9: W2 >= 1.5e-07  joint <= 1.68053561e-12  ratio >= 89257.2578  t=5
+d=11: W2 >= 1.4e-07  joint <= 1.3012532e-11  ratio >= 10758.8592  t=5
+d=13: W2 >= 1.43333333e-07  joint <= 1.85353013e-13  ratio >= 773299.18  t=6
+80 exact joint-bound rows, geometry and 16,384 distance-five residuals verified.
++ path_certificate.py --table
++ verify_willow.py --inputs <scratch>/inputs
+d3_at_q6_7/X/r30: 13,666/50,000 logical failures, 6,350/50,000 maximum detector count
+d3_at_q6_7/Z/r30: 10,665/50,000 logical failures, 6,354/50,000 maximum detector count
+d5_at_q6_5/X/r30: 5,487/50,000 logical failures, 6,922/50,000 maximum detector count
+d5_at_q6_5/Z/r30: 5,080/50,000 logical failures, 7,036/50,000 maximum detector count
+d7_at_q6_7/X/r30: 3,054/50,000 logical failures, 6,998/50,000 maximum detector count
+d7_at_q6_7/Z/r30: 2,720/50,000 logical failures, 22,452/50,000 maximum detector count
+Verified 6 configurations and 4,800 detector marginals.
++ finite_bounds.py
+Finite-patch snapshots match.
++ analyze_willow.py --inputs <scratch>/inputs --out <scratch>/willow
+d3_at_q6_7/X/r30: 13666/50000 logical failures, max detector 12.70%, upper 13.42%, d_c=3, degree=158
+d3_at_q6_7/Z/r30: 10665/50000 logical failures, max detector 12.71%, upper 13.43%, d_c=3, degree=158
+d5_at_q6_5/X/r30: 5487/50000 logical failures, max detector 13.84%, upper 14.59%, d_c=5, degree=258
+d5_at_q6_5/Z/r30: 5080/50000 logical failures, max detector 14.07%, upper 14.83%, d_c=5, degree=258
+d7_at_q6_7/X/r30: 3054/50000 logical failures, max detector 14.00%, upper 14.75%, d_c=7, degree=268
+d7_at_q6_7/Z/r30: 2720/50000 logical failures, max detector 44.90%, upper 45.97%, d_c=7, degree=268
+Verified all Willow counts, model maps, witnesses, distances and confidence endpoints.
++ pairs/exact_distance_three.py --verify pairs/d3_p3_7.json
+Verified d=3 p=3/7: J_2=141592121/201768035 (0.701756950748)
++ pairs/exact_distance_three.py --verify pairs/d3_p3_10.json
+Verified d=3 p=3/10: J_2=11997779/23437500 (0.511905237333)
++ pairs/exact_distance_three.py --verify pairs/d3_p3_20.json
+Verified d=3 p=3/20: J_2=595669913/3000000000 (0.198556637667)
++ run_willow.py --inputs <scratch>/inputs --out <scratch>/willow_v8_results.json
+d3_at_q6_7/X/r30 completed
+d3_at_q6_7/Z/r30 completed
+d5_at_q6_5/X/r30 completed
+d5_at_q6_5/Z/r30 completed
+d7_at_q6_7/X/r30 completed
+d7_at_q6_7/Z/r30 completed
++ contrast.py --inputs <scratch>/inputs --out <scratch>/contrast.json
+d3_at_q6_7/X/r30 0.0 363 363 38 0.06721 0.02662 [14, 25] [0.11080780335600002, 0.023975837604909806]
+d3_at_q6_7/X/r30 0.1 360 363 0 0.08209 0.05012 [14, 25] [0.13534095664468812, 0.05453360978791968]
+d3_at_q6_7/Z/r30 0.0 363 363 33 0.06891 0.02447 [119, 127] [0.126078790034, 0.05294783262368613]
+d3_at_q6_7/Z/r30 0.1 363 363 1 0.08416 0.04593 [119, 127] [0.15399298189302452, 0.0855312150093594]
+d5_at_q6_5/X/r30 0.0 1514 1515 100 0.07504 0.02456 [649, 678] [0.125788049175, 0.027796538764803952]
+d5_at_q6_5/X/r30 0.1 1510 1515 3 0.09165 0.04646 [649, 678] [0.15363787020593206, 0.06324170824172763]
+d5_at_q6_5/Z/r30 0.0 1515 1515 144 0.08183 0.02659 [196, 218] [0.12254702930600002, 0.026234083649208963]
+d5_at_q6_5/Z/r30 0.1 1508 1515 5 0.09994 0.05046 [508, 535] [0.14764804882990162, 0.06027373657459373]
+d7_at_q6_7/X/r30 0.0 3394 3395 205 0.08284 0.02555 [188, 243] [0.126577157666, 0.027873004917870748]
+d7_at_q6_7/X/r30 0.1 3381 3395 5 0.10118 0.04855 [188, 243] [0.1546016894933271, 0.06548015820609694]
+d7_at_q6_7/Z/r30 0.0 3393 3395 261 0.08759 0.02663 [594, 642] [0.1472538775, 0.047029446015688585]
+d7_at_q6_7/Z/r30 0.1 3386 3395 34 0.10698 0.0514 [1362, 1410] [0.17672418841242515, 0.08496155507422348]
++ verify_results.py <scratch>/willow_v8_results.json --inputs <scratch>/inputs --pinned-manifest willow_source_manifest.json
+d3_at_q6_7/X/r30: nominal direct solve 1.491772489
+d3_at_q6_7/Z/r30: nominal direct solve 1.469702431
+d5_at_q6_5/X/r30: nominal direct solve 2.041198215
+d5_at_q6_5/Z/r30: nominal direct solve 2.026824258
+d7_at_q6_7/X/r30: nominal direct solve 8.391625893
+d7_at_q6_7/Z/r30: nominal direct solve 8.022131184
+Verified the six projected dictionaries, contrasts and three exact pair LPs.
++ theory/check_hgp_conjugation.py
+3 x 3: N=369, logical qubits=17, seed max (row, column) degrees=(8, 4), CSS conjugation max weights=(4, 4)
+3 x 4: N=492, logical qubits=21, seed max (row, column) degrees=(8, 4), CSS conjugation max weights=(4, 4)
+4 x 5: N=820, logical qubits=31, seed max (row, column) degrees=(8, 4), CSS conjugation max weights=(4, 4)
+All requested checks passed.

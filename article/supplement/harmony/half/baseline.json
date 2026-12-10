@@ -1,0 +1,242 @@
+{
+  "d3_at_q6_7/X/r30": {
+    "shots": 25000,
+    "graph": {
+      "one_component": 942,
+      "two_components_across_sectors": 2303,
+      "invisible_after_projection": 455,
+      "full_bits": 240,
+      "retained_bits": 124,
+      "full_edges": 942,
+      "retained_edges": 487,
+      "paired_mechanism_types": 2303,
+      "projected_multicomponent": 0
+    },
+    "errors": {
+      "google_harmony": 6849,
+      "google_single": 6965,
+      "pymatching_correlated_full": 7287,
+      "pymatching_correlated_projected": 7962,
+      "pymatching_ordinary_projected": 7962
+    },
+    "prediction_sha256": {
+      "google_harmony": "e93a3e37c0d8aa3fd9b60fd79cf96c2cae15c5d31922b4d4a7305784ba74c0e6",
+      "google_single": "41204c2af1a8391ae0b3181b2440123340d4dcdfe0513fe402ec2e096cd1754d",
+      "pymatching_correlated_full": "713fe4e2088e9184357cd05f601d1fa6b9172fc7fce799a2769a1b8c1192fc40",
+      "pymatching_correlated_projected": "123f0dbf243553b2d941ca7de329298bcb37ca27e20cfde8e40d4651ac8aaf65",
+      "pymatching_ordinary_projected": "123f0dbf243553b2d941ca7de329298bcb37ca27e20cfde8e40d4651ac8aaf65"
+    },
+    "google_vs_pymatching_single": {
+      "first_only_wrong": 897,
+      "second_only_wrong": 1219,
+      "both_wrong": 6068,
+      "both_right": 16816
+    },
+    "full_vs_projected": {
+      "first_only_wrong": 2393,
+      "second_only_wrong": 3068,
+      "both_wrong": 4894,
+      "both_right": 14645
+    }
+  },
+  "d3_at_q6_7/Z/r30": {
+    "shots": 25000,
+    "graph": {
+      "one_component": 942,
+      "two_components_across_sectors": 2301,
+      "invisible_after_projection": 455,
+      "full_bits": 240,
+      "retained_bits": 124,
+      "full_edges": 942,
+      "retained_edges": 487,
+      "paired_mechanism_types": 2301,
+      "projected_multicomponent": 0
+    },
+    "errors": {
+      "google_harmony": 5388,
+      "google_single": 5773,
+      "pymatching_correlated_full": 6017,
+      "pymatching_correlated_projected": 6356,
+      "pymatching_ordinary_projected": 6356
+    },
+    "prediction_sha256": {
+      "google_harmony": "34348a3f3c937c1dbf2d965be9a5daeb105e752da55c1d4b189005d370de329c",
+      "google_single": "722c0501fb88fa7a6bd7fba12b51b91e9c5a88f7cf324a68187a221a8e05ce65",
+      "pymatching_correlated_full": "66214ee6611b0418d4ee4e316ecac42bbab5528183cf11bef45229c47b81a3c8",
+      "pymatching_correlated_projected": "91ace7aa63c9ad2b4b3c1167fb0eb620692f033c2e106aae06dcb1c08e391379",
+      "pymatching_ordinary_projected": "91ace7aa63c9ad2b4b3c1167fb0eb620692f033c2e106aae06dcb1c08e391379"
+    },
+    "google_vs_pymatching_single": {
+      "first_only_wrong": 1032,
+      "second_only_wrong": 1276,
+      "both_wrong": 4741,
+      "both_right": 17951
+    },
+    "full_vs_projected": {
+      "first_only_wrong": 2144,
+      "second_only_wrong": 2483,
+      "both_wrong": 3873,
+      "both_right": 16500
+    }
+  },
+  "d5_at_q6_5/X/r30": {
+    "shots": 25000,
+    "graph": {
+      "one_component": 3302,
+      "two_components_across_sectors": 8577,
+      "invisible_after_projection": 1601,
+      "full_bits": 720,
+      "retained_bits": 372,
+      "full_edges": 3302,
+      "retained_edges": 1701,
+      "paired_mechanism_types": 8577,
+      "projected_multicomponent": 0
+    },
+    "errors": {
+      "google_harmony": 2751,
+      "google_single": 3033,
+      "pymatching_correlated_full": 3064,
+      "pymatching_correlated_projected": 4568,
+      "pymatching_ordinary_projected": 4568
+    },
+    "prediction_sha256": {
+      "google_harmony": "40eae01e1b56c02f104ef6d76b5548c656e872cc30b05d23da51b660399313f2",
+      "google_single": "7d2623a9584da4b0774fa00dee21a7a6166798b9697924c23777c55488ef9397",
+      "pymatching_correlated_full": "358323073d80d6cd2663ca6b9582107afa34b65a5f6b4892c31a36aff3a107bc",
+      "pymatching_correlated_projected": "cfd7f5523788dc2272352523884101f01d73b08c71043f10466963f33fc9cf48",
+      "pymatching_ordinary_projected": "cfd7f5523788dc2272352523884101f01d73b08c71043f10466963f33fc9cf48"
+    },
+    "google_vs_pymatching_single": {
+      "first_only_wrong": 457,
+      "second_only_wrong": 488,
+      "both_wrong": 2576,
+      "both_right": 21479
+    },
+    "full_vs_projected": {
+      "first_only_wrong": 1127,
+      "second_only_wrong": 2631,
+      "both_wrong": 1937,
+      "both_right": 19305
+    }
+  },
+  "d5_at_q6_5/Z/r30": {
+    "shots": 25000,
+    "graph": {
+      "one_component": 3302,
+      "two_components_across_sectors": 8575,
+      "invisible_after_projection": 1601,
+      "full_bits": 720,
+      "retained_bits": 372,
+      "full_edges": 3302,
+      "retained_edges": 1701,
+      "paired_mechanism_types": 8575,
+      "projected_multicomponent": 0
+    },
+    "errors": {
+      "google_harmony": 2499,
+      "google_single": 2845,
+      "pymatching_correlated_full": 2896,
+      "pymatching_correlated_projected": 4029,
+      "pymatching_ordinary_projected": 4029
+    },
+    "prediction_sha256": {
+      "google_harmony": "a5eed53f609d8dc74894b44d0eb0a6d1cfba586e406fa8d7b0d4eecbc3ca6b22",
+      "google_single": "c1f7ad31c679f289ea4ceb28fcca72595a5f4ef9da77938b45806f68a6ae5d9d",
+      "pymatching_correlated_full": "7772ce3cfe2cd20584d761141c54dcb4eef07ab43a6e2c6339bbd0f2cbc151a0",
+      "pymatching_correlated_projected": "a30ad1feb8a8c957886e4efe7f960590917416f5f57f1af566695889757e9557",
+      "pymatching_ordinary_projected": "a30ad1feb8a8c957886e4efe7f960590917416f5f57f1af566695889757e9557"
+    },
+    "google_vs_pymatching_single": {
+      "first_only_wrong": 436,
+      "second_only_wrong": 487,
+      "both_wrong": 2409,
+      "both_right": 21668
+    },
+    "full_vs_projected": {
+      "first_only_wrong": 1107,
+      "second_only_wrong": 2240,
+      "both_wrong": 1789,
+      "both_right": 19864
+    }
+  },
+  "d7_at_q6_7/X/r30": {
+    "shots": 25000,
+    "graph": {
+      "one_component": 7078,
+      "two_components_across_sectors": 18819,
+      "invisible_after_projection": 3435,
+      "full_bits": 1440,
+      "retained_bits": 744,
+      "full_edges": 7078,
+      "retained_edges": 3643,
+      "paired_mechanism_types": 18819,
+      "projected_multicomponent": 0
+    },
+    "errors": {
+      "google_harmony": 1475,
+      "google_single": 1721,
+      "pymatching_correlated_full": 1719,
+      "pymatching_correlated_projected": 2959,
+      "pymatching_ordinary_projected": 2959
+    },
+    "prediction_sha256": {
+      "google_harmony": "a401f3fdc212cea6903bf7865c38fa1b0a0817e3f87e5038c9297763596d8202",
+      "google_single": "af2262391fb2f9aa610f7e96ff88405486a85cdb63ceaf40216b88184069698d",
+      "pymatching_correlated_full": "730cd6e53910d578d09cf2e4500aa08b1d550f4ed05b55e774725bb132fde47e",
+      "pymatching_correlated_projected": "2a562a2ed7c15084b8fdef0a594bdcf69958592fe976f7dba2102e491b071ef0",
+      "pymatching_ordinary_projected": "2a562a2ed7c15084b8fdef0a594bdcf69958592fe976f7dba2102e491b071ef0"
+    },
+    "google_vs_pymatching_single": {
+      "first_only_wrong": 317,
+      "second_only_wrong": 315,
+      "both_wrong": 1404,
+      "both_right": 22964
+    },
+    "full_vs_projected": {
+      "first_only_wrong": 684,
+      "second_only_wrong": 1924,
+      "both_wrong": 1035,
+      "both_right": 21357
+    }
+  },
+  "d7_at_q6_7/Z/r30": {
+    "shots": 25000,
+    "graph": {
+      "one_component": 7078,
+      "two_components_across_sectors": 18817,
+      "invisible_after_projection": 3435,
+      "full_bits": 1440,
+      "retained_bits": 744,
+      "full_edges": 7078,
+      "retained_edges": 3643,
+      "paired_mechanism_types": 18817,
+      "projected_multicomponent": 0
+    },
+    "errors": {
+      "google_harmony": 1454,
+      "google_single": 1722,
+      "pymatching_correlated_full": 1746,
+      "pymatching_correlated_projected": 2989,
+      "pymatching_ordinary_projected": 2989
+    },
+    "prediction_sha256": {
+      "google_harmony": "2ef2b52024718bd0802fb6b4e26e0caf556755651accc2fae600fbd5988c3851",
+      "google_single": "b50c266aea77f63e03df8649697e81f405b848aeab64a1a6fbfbe2fc383c782e",
+      "pymatching_correlated_full": "04599b2cf99d6f8909a44f965dd96dc767103f9129374a99c773d0c210f94cca",
+      "pymatching_correlated_projected": "f13290f1934d6a17007b81b40f96ba8cd3136c100cf7e7af8dd1a4c26b4272ce",
+      "pymatching_ordinary_projected": "f13290f1934d6a17007b81b40f96ba8cd3136c100cf7e7af8dd1a4c26b4272ce"
+    },
+    "google_vs_pymatching_single": {
+      "first_only_wrong": 321,
+      "second_only_wrong": 345,
+      "both_wrong": 1401,
+      "both_right": 22933
+    },
+    "full_vs_projected": {
+      "first_only_wrong": 731,
+      "second_only_wrong": 1974,
+      "both_wrong": 1015,
+      "both_right": 21280
+    }
+  }
+}

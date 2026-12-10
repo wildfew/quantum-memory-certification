@@ -1,0 +1,1334 @@
+{
+  "protocol": "design.json",
+  "observations_per_basis": 25000,
+  "source_doi": "10.5281/zenodo.13273331",
+  "independent_upper_assumption": "Independent records with the tested five preparations equally weighted; simultaneous one-sided 95% Chernoff bounds over 26 decoder/basis error means.",
+  "packages": {
+    "python": "3.10.9",
+    "numpy": "1.23.1",
+    "scipy": "1.11.2",
+    "stim": "1.15.0",
+    "pymatching": "2.3.1"
+  },
+  "bases": {
+    "X": {
+      "archive_google_errors": 1475,
+      "cases": {
+        "full": {
+          "N": 25000,
+          "errors": 1496,
+          "error_percent": 5.984,
+          "simultaneous_upper_percent": 6.529248635379716,
+          "errors_per_preparation": [
+            307,
+            282,
+            332,
+            295,
+            280
+          ],
+          "new_errors_vs_full": 0,
+          "corrected_errors_vs_full": 0,
+          "different_decisions_vs_full": 0,
+          "majority_vote_errors": 1544,
+          "visible_detectors": 1440,
+          "removed_detectors": 0,
+          "output_sha256": "01836e831712357d83ab7b6c900c3d34bbc8b1081dea256245ee6a37e60370fd",
+          "independent_python_spot_checks": 5,
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.713641625,
+              "case_seconds": 6.713641625,
+              "time_saved_percent": 0.0
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.551862121,
+              "case_seconds": 6.551862121,
+              "time_saved_percent": 0.0
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.628197248,
+              "case_seconds": 6.628197248,
+              "time_saved_percent": 0.0
+            }
+          ],
+          "median_time_saved_percent": 0.0,
+          "timing_range_percent": [
+            0.0,
+            0.0
+          ]
+        },
+        "sites10": {
+          "N": 25000,
+          "errors": 1623,
+          "error_percent": 6.492,
+          "simultaneous_upper_percent": 7.057636515417453,
+          "errors_per_preparation": [
+            336,
+            300,
+            356,
+            330,
+            301
+          ],
+          "new_errors_vs_full": 327,
+          "corrected_errors_vs_full": 200,
+          "different_decisions_vs_full": 527,
+          "majority_vote_errors": 1728,
+          "visible_detectors": 1370,
+          "removed_detectors": 70,
+          "output_sha256": "aee650d3466579eda00a57f5bcee6f6a093b05c7a9042ee53717588b3843fc1f",
+          "independent_python_spot_checks": 5,
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.713641625,
+              "case_seconds": 6.507844582000001,
+              "time_saved_percent": 3.0653563966485886
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.551862121,
+              "case_seconds": 6.391375203000001,
+              "time_saved_percent": 2.449485581902089
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.628197248,
+              "case_seconds": 6.489747543,
+              "time_saved_percent": 2.0887988063688967
+            }
+          ],
+          "median_time_saved_percent": 2.449485581902089,
+          "timing_range_percent": [
+            2.0887988063688967,
+            3.0653563966485886
+          ]
+        },
+        "late10": {
+          "N": 25000,
+          "errors": 1655,
+          "error_percent": 6.62,
+          "simultaneous_upper_percent": 7.19061718314956,
+          "errors_per_preparation": [
+            331,
+            323,
+            350,
+            330,
+            321
+          ],
+          "new_errors_vs_full": 291,
+          "corrected_errors_vs_full": 132,
+          "different_decisions_vs_full": 423,
+          "majority_vote_errors": 1682,
+          "visible_detectors": 1370,
+          "removed_detectors": 70,
+          "output_sha256": "d91412a5e119a9de90682c0470e781296ee1a9d38246ba202ea7d4ceaac7b14c",
+          "independent_python_spot_checks": 5,
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.713641625,
+              "case_seconds": 6.399938333000001,
+              "time_saved_percent": 4.672624925820335
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.551862121,
+              "case_seconds": 6.175970459,
+              "time_saved_percent": 5.737172960267179
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.628197248,
+              "case_seconds": 6.261530124,
+              "time_saved_percent": 5.531928370276528
+            }
+          ],
+          "median_time_saved_percent": 5.531928370276528,
+          "timing_range_percent": [
+            4.672624925820335,
+            5.737172960267179
+          ]
+        },
+        "randA10": {
+          "N": 25000,
+          "errors": 1629,
+          "error_percent": 6.516,
+          "simultaneous_upper_percent": 7.0825750028911285,
+          "errors_per_preparation": [
+            333,
+            313,
+            350,
+            328,
+            305
+          ],
+          "new_errors_vs_full": 474,
+          "corrected_errors_vs_full": 341,
+          "different_decisions_vs_full": 815,
+          "majority_vote_errors": 1707,
+          "visible_detectors": 1370,
+          "removed_detectors": 70,
+          "output_sha256": "ff2c2e91db51be77e10b70812535abe10b7b5588a797fb3cb4c93657115e199a",
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.713641625,
+              "case_seconds": 6.396097334,
+              "time_saved_percent": 4.729836782135354
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.551862121,
+              "case_seconds": 6.3001287470000005,
+              "time_saved_percent": 3.8421653165310765
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.628197248,
+              "case_seconds": 6.2572846680000005,
+              "time_saved_percent": 5.595979813544616
+            }
+          ],
+          "median_time_saved_percent": 4.729836782135354,
+          "timing_range_percent": [
+            3.8421653165310765,
+            5.595979813544616
+          ]
+        },
+        "randB10": {
+          "N": 25000,
+          "errors": 1599,
+          "error_percent": 6.396,
+          "simultaneous_upper_percent": 6.957860934578901,
+          "errors_per_preparation": [
+            329,
+            303,
+            358,
+            315,
+            294
+          ],
+          "new_errors_vs_full": 468,
+          "corrected_errors_vs_full": 365,
+          "different_decisions_vs_full": 833,
+          "majority_vote_errors": 1706,
+          "visible_detectors": 1370,
+          "removed_detectors": 70,
+          "output_sha256": "7cc46b05bc32ca2a85241b6c5001db457e1410f0c74506f950ed4f5068603a53",
+          "independent_python_spot_checks": 5,
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.713641625,
+              "case_seconds": 6.302872708000001,
+              "time_saved_percent": 6.118421863186652
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.551862121,
+              "case_seconds": 6.2722131260000005,
+              "time_saved_percent": 4.268236874272279
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.628197248,
+              "case_seconds": 6.273037167,
+              "time_saved_percent": 5.358320938731365
+            }
+          ],
+          "median_time_saved_percent": 5.358320938731365,
+          "timing_range_percent": [
+            4.268236874272279,
+            6.118421863186652
+          ]
+        },
+        "sites20": {
+          "N": 25000,
+          "errors": 1808,
+          "error_percent": 7.232,
+          "simultaneous_upper_percent": 7.825634120855793,
+          "errors_per_preparation": [
+            382,
+            353,
+            379,
+            369,
+            325
+          ],
+          "new_errors_vs_full": 622,
+          "corrected_errors_vs_full": 310,
+          "different_decisions_vs_full": 932,
+          "majority_vote_errors": 1925,
+          "visible_detectors": 1301,
+          "removed_detectors": 139,
+          "output_sha256": "416f3098f82af302cfee7ce55b17b10a88d8e15c1635ced9ea9d831537fc129f",
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.713641625,
+              "case_seconds": 6.358541377000001,
+              "time_saved_percent": 5.2892344845708035
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.551862121,
+              "case_seconds": 6.320238335,
+              "time_saved_percent": 3.535235963797234
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.628197248,
+              "case_seconds": 6.343711835000001,
+              "time_saved_percent": 4.292048084203293
+            }
+          ],
+          "median_time_saved_percent": 4.292048084203293,
+          "timing_range_percent": [
+            3.535235963797234,
+            5.2892344845708035
+          ]
+        },
+        "late20": {
+          "N": 25000,
+          "errors": 1759,
+          "error_percent": 7.036,
+          "simultaneous_upper_percent": 7.622400937204474,
+          "errors_per_preparation": [
+            348,
+            346,
+            377,
+            353,
+            335
+          ],
+          "new_errors_vs_full": 459,
+          "corrected_errors_vs_full": 196,
+          "different_decisions_vs_full": 655,
+          "majority_vote_errors": 1792,
+          "visible_detectors": 1301,
+          "removed_detectors": 139,
+          "output_sha256": "018bd067f0a4586f0eb3b6070b341701e4b4c97c79dccf83b2d555eac03e07da",
+          "independent_python_spot_checks": 5,
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.713641625,
+              "case_seconds": 5.896766039,
+              "time_saved_percent": 12.167399328527607
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.551862121,
+              "case_seconds": 5.837195043,
+              "time_saved_percent": 10.907846728174453
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.628197248,
+              "case_seconds": 5.86781633,
+              "time_saved_percent": 11.471911434582582
+            }
+          ],
+          "median_time_saved_percent": 11.471911434582582,
+          "timing_range_percent": [
+            10.907846728174453,
+            12.167399328527607
+          ]
+        },
+        "randA20": {
+          "N": 25000,
+          "errors": 1814,
+          "error_percent": 7.256,
+          "simultaneous_upper_percent": 7.850511232624317,
+          "errors_per_preparation": [
+            389,
+            327,
+            384,
+            369,
+            345
+          ],
+          "new_errors_vs_full": 735,
+          "corrected_errors_vs_full": 417,
+          "different_decisions_vs_full": 1152,
+          "majority_vote_errors": 1901,
+          "visible_detectors": 1301,
+          "removed_detectors": 139,
+          "output_sha256": "5b44e54e2042159351ad07c08121cf8ab3e773153a719b7e65a95c3834a550b5",
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.713641625,
+              "case_seconds": 5.787922458000001,
+              "time_saved_percent": 13.788629460840484
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.551862121,
+              "case_seconds": 5.73199958,
+              "time_saved_percent": 12.513427875293349
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.628197248,
+              "case_seconds": 5.7201525,
+              "time_saved_percent": 13.699724284366976
+            }
+          ],
+          "median_time_saved_percent": 13.699724284366976,
+          "timing_range_percent": [
+            12.513427875293349,
+            13.788629460840484
+          ]
+        },
+        "randB20": {
+          "N": 25000,
+          "errors": 1789,
+          "error_percent": 7.156,
+          "simultaneous_upper_percent": 7.746844339689309,
+          "errors_per_preparation": [
+            350,
+            351,
+            397,
+            358,
+            333
+          ],
+          "new_errors_vs_full": 726,
+          "corrected_errors_vs_full": 433,
+          "different_decisions_vs_full": 1159,
+          "majority_vote_errors": 1917,
+          "visible_detectors": 1301,
+          "removed_detectors": 139,
+          "output_sha256": "438a3b71441b4307d58fc993a0f72046ae7bb3fcb22a565c932fb7c9b838089b",
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.713641625,
+              "case_seconds": 5.750591292,
+              "time_saved_percent": 14.344678891018404
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.551862121,
+              "case_seconds": 5.732268584000001,
+              "time_saved_percent": 12.509322111236765
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.628197248,
+              "case_seconds": 5.691732786,
+              "time_saved_percent": 14.128494173624206
+            }
+          ],
+          "median_time_saved_percent": 14.128494173624206,
+          "timing_range_percent": [
+            12.509322111236765,
+            14.344678891018404
+          ]
+        },
+        "sites30": {
+          "N": 25000,
+          "errors": 1883,
+          "error_percent": 7.532,
+          "simultaneous_upper_percent": 8.13646756645474,
+          "errors_per_preparation": [
+            386,
+            387,
+            395,
+            369,
+            346
+          ],
+          "new_errors_vs_full": 774,
+          "corrected_errors_vs_full": 387,
+          "different_decisions_vs_full": 1161,
+          "majority_vote_errors": 2030,
+          "visible_detectors": 1231,
+          "removed_detectors": 209,
+          "output_sha256": "655c7cd8274e0f2f35236c7471ef3fa6336aeeb74938046d91eaa6e4fc5d3db4",
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.713641625,
+              "case_seconds": 5.979291994,
+              "time_saved_percent": 10.938171442834498
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.551862121,
+              "case_seconds": 5.956561415,
+              "time_saved_percent": 9.085977314631588
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.628197248,
+              "case_seconds": 5.883625751,
+              "time_saved_percent": 11.233393774222211
+            }
+          ],
+          "median_time_saved_percent": 10.938171442834498,
+          "timing_range_percent": [
+            9.085977314631588,
+            11.233393774222211
+          ]
+        },
+        "late30": {
+          "N": 25000,
+          "errors": 1921,
+          "error_percent": 7.684,
+          "simultaneous_upper_percent": 8.293851092408717,
+          "errors_per_preparation": [
+            389,
+            363,
+            414,
+            382,
+            373
+          ],
+          "new_errors_vs_full": 694,
+          "corrected_errors_vs_full": 269,
+          "different_decisions_vs_full": 963,
+          "majority_vote_errors": 1928,
+          "visible_detectors": 1231,
+          "removed_detectors": 209,
+          "output_sha256": "91debe0a03828105fd932f67cba696434ba5dc34ace026440f8ae37d093f5803",
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.713641625,
+              "case_seconds": 5.492554085,
+              "time_saved_percent": 18.18815492702145
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.551862121,
+              "case_seconds": 5.416443915,
+              "time_saved_percent": 17.329702381262912
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.628197248,
+              "case_seconds": 5.426402959000001,
+              "time_saved_percent": 18.13154081017475
+            }
+          ],
+          "median_time_saved_percent": 18.13154081017475,
+          "timing_range_percent": [
+            17.329702381262912,
+            18.18815492702145
+          ]
+        },
+        "randA30": {
+          "N": 25000,
+          "errors": 1961,
+          "error_percent": 7.844,
+          "simultaneous_upper_percent": 8.45944415950855,
+          "errors_per_preparation": [
+            410,
+            371,
+            427,
+            384,
+            369
+          ],
+          "new_errors_vs_full": 948,
+          "corrected_errors_vs_full": 483,
+          "different_decisions_vs_full": 1431,
+          "majority_vote_errors": 2039,
+          "visible_detectors": 1231,
+          "removed_detectors": 209,
+          "output_sha256": "f84fea6476bfea9e24d697af1f3c297bad5420c9031d65d7a2e046c3f3ecef3a",
+          "independent_python_spot_checks": 5,
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.713641625,
+              "case_seconds": 5.258476750000001,
+              "time_saved_percent": 21.674747570399234
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.551862121,
+              "case_seconds": 5.223087582000001,
+              "time_saved_percent": 20.280868468538383
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.628197248,
+              "case_seconds": 5.270453254,
+              "time_saved_percent": 20.484363141270233
+            }
+          ],
+          "median_time_saved_percent": 20.484363141270233,
+          "timing_range_percent": [
+            20.280868468538383,
+            21.674747570399234
+          ]
+        },
+        "randB30": {
+          "N": 25000,
+          "errors": 1911,
+          "error_percent": 7.644,
+          "simultaneous_upper_percent": 8.252441077576314,
+          "errors_per_preparation": [
+            399,
+            355,
+            401,
+            379,
+            377
+          ],
+          "new_errors_vs_full": 871,
+          "corrected_errors_vs_full": 456,
+          "different_decisions_vs_full": 1327,
+          "majority_vote_errors": 2007,
+          "visible_detectors": 1231,
+          "removed_detectors": 209,
+          "output_sha256": "290c71dc56031e787c40da2facfe3e1beaae64900c8d3e304166ebf7774c9dce",
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.713641625,
+              "case_seconds": 5.278758253,
+              "time_saved_percent": 21.372653652778194
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.551862121,
+              "case_seconds": 5.229474582,
+              "time_saved_percent": 20.18338473212813
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.628197248,
+              "case_seconds": 5.256699416,
+              "time_saved_percent": 20.69186810054329
+            }
+          ],
+          "median_time_saved_percent": 20.69186810054329,
+          "timing_range_percent": [
+            20.18338473212813,
+            21.372653652778194
+          ]
+        }
+      }
+    },
+    "Z": {
+      "archive_google_errors": 1454,
+      "cases": {
+        "full": {
+          "N": 25000,
+          "errors": 1452,
+          "error_percent": 5.808,
+          "simultaneous_upper_percent": 6.345939239334622,
+          "errors_per_preparation": [
+            285,
+            278,
+            300,
+            318,
+            271
+          ],
+          "new_errors_vs_full": 0,
+          "corrected_errors_vs_full": 0,
+          "different_decisions_vs_full": 0,
+          "majority_vote_errors": 1542,
+          "visible_detectors": 1440,
+          "removed_detectors": 0,
+          "output_sha256": "570809ce67c7682d785dc22908ac090876176eba106154c8061fe9da83edf797",
+          "independent_python_spot_checks": 5,
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.81992404,
+              "case_seconds": 6.81992404,
+              "time_saved_percent": 0.0
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.8333399120000005,
+              "case_seconds": 6.8333399120000005,
+              "time_saved_percent": 0.0
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.677982964000001,
+              "case_seconds": 6.677982964000001,
+              "time_saved_percent": 0.0
+            }
+          ],
+          "median_time_saved_percent": 0.0,
+          "timing_range_percent": [
+            0.0,
+            0.0
+          ]
+        },
+        "sites10": {
+          "N": 25000,
+          "errors": 1619,
+          "error_percent": 6.476,
+          "simultaneous_upper_percent": 7.041009662292205,
+          "errors_per_preparation": [
+            317,
+            323,
+            323,
+            352,
+            304
+          ],
+          "new_errors_vs_full": 352,
+          "corrected_errors_vs_full": 185,
+          "different_decisions_vs_full": 537,
+          "majority_vote_errors": 1723,
+          "visible_detectors": 1370,
+          "removed_detectors": 70,
+          "output_sha256": "bd7dfdd6337999e78ae7e2eac3989c2bf172abc19fc9e0b35b395da1d655bd49",
+          "independent_python_spot_checks": 5,
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.81992404,
+              "case_seconds": 6.692513291,
+              "time_saved_percent": 1.8682136084319234
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.8333399120000005,
+              "case_seconds": 6.648791333,
+              "time_saved_percent": 2.7007083121376008
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.677982964000001,
+              "case_seconds": 6.516587119,
+              "time_saved_percent": 2.4168352310879104
+            }
+          ],
+          "median_time_saved_percent": 2.4168352310879104,
+          "timing_range_percent": [
+            1.8682136084319234,
+            2.7007083121376008
+          ]
+        },
+        "late10": {
+          "N": 25000,
+          "errors": 1587,
+          "error_percent": 6.348,
+          "simultaneous_upper_percent": 6.907960006939174,
+          "errors_per_preparation": [
+            318,
+            315,
+            326,
+            343,
+            285
+          ],
+          "new_errors_vs_full": 274,
+          "corrected_errors_vs_full": 139,
+          "different_decisions_vs_full": 413,
+          "majority_vote_errors": 1652,
+          "visible_detectors": 1370,
+          "removed_detectors": 70,
+          "output_sha256": "232dff9a52864796990008ff6554d4a6a5fd2326b3e6921cd1533a5820ade243",
+          "independent_python_spot_checks": 5,
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.81992404,
+              "case_seconds": 6.459735541000001,
+              "time_saved_percent": 5.281415113825805
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.8333399120000005,
+              "case_seconds": 6.427352454,
+              "time_saved_percent": 5.941274153317721
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.677982964000001,
+              "case_seconds": 6.3121297940000005,
+              "time_saved_percent": 5.478498102978991
+            }
+          ],
+          "median_time_saved_percent": 5.478498102978991,
+          "timing_range_percent": [
+            5.281415113825805,
+            5.941274153317721
+          ]
+        },
+        "randA10": {
+          "N": 25000,
+          "errors": 1626,
+          "error_percent": 6.504,
+          "simultaneous_upper_percent": 7.070106027447834,
+          "errors_per_preparation": [
+            323,
+            329,
+            328,
+            347,
+            299
+          ],
+          "new_errors_vs_full": 490,
+          "corrected_errors_vs_full": 316,
+          "different_decisions_vs_full": 806,
+          "majority_vote_errors": 1750,
+          "visible_detectors": 1370,
+          "removed_detectors": 70,
+          "output_sha256": "057c82955d26237f16b9a069c4db43bbbae25518b4260ec14196447b8d420b4a",
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.81992404,
+              "case_seconds": 6.429177249,
+              "time_saved_percent": 5.729488902049407
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.8333399120000005,
+              "case_seconds": 6.355473127000001,
+              "time_saved_percent": 6.993165730872242
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.677982964000001,
+              "case_seconds": 6.271967622,
+              "time_saved_percent": 6.079909819907725
+            }
+          ],
+          "median_time_saved_percent": 6.079909819907725,
+          "timing_range_percent": [
+            5.729488902049407,
+            6.993165730872242
+          ]
+        },
+        "randB10": {
+          "N": 25000,
+          "errors": 1629,
+          "error_percent": 6.516,
+          "simultaneous_upper_percent": 7.0825750028911285,
+          "errors_per_preparation": [
+            326,
+            326,
+            332,
+            346,
+            299
+          ],
+          "new_errors_vs_full": 486,
+          "corrected_errors_vs_full": 309,
+          "different_decisions_vs_full": 795,
+          "majority_vote_errors": 1734,
+          "visible_detectors": 1370,
+          "removed_detectors": 70,
+          "output_sha256": "4960565e9650603cc37947782156e9f1a74337229d64758fe94f4dbcb00c9cce",
+          "independent_python_spot_checks": 5,
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.81992404,
+              "case_seconds": 6.445477039,
+              "time_saved_percent": 5.490486386707616
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.8333399120000005,
+              "case_seconds": 6.429358124,
+              "time_saved_percent": 5.9119229132824085
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.677982964000001,
+              "case_seconds": 6.290514292,
+              "time_saved_percent": 5.802181198855793
+            }
+          ],
+          "median_time_saved_percent": 5.802181198855793,
+          "timing_range_percent": [
+            5.490486386707616,
+            5.9119229132824085
+          ]
+        },
+        "sites20": {
+          "N": 25000,
+          "errors": 1732,
+          "error_percent": 6.928,
+          "simultaneous_upper_percent": 7.51036077742082,
+          "errors_per_preparation": [
+            341,
+            350,
+            350,
+            374,
+            317
+          ],
+          "new_errors_vs_full": 582,
+          "corrected_errors_vs_full": 302,
+          "different_decisions_vs_full": 884,
+          "majority_vote_errors": 1870,
+          "visible_detectors": 1301,
+          "removed_detectors": 139,
+          "output_sha256": "bd6b01cc1810defee954fc35eabd62f10ffa73eb29a0967c655f2bb76d19da5e",
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.81992404,
+              "case_seconds": 6.534687836000001,
+              "time_saved_percent": 4.182395615069046
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.8333399120000005,
+              "case_seconds": 6.516457087,
+              "time_saved_percent": 4.637305169665629
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.677982964000001,
+              "case_seconds": 6.374616209,
+              "time_saved_percent": 4.54279019032251
+            }
+          ],
+          "median_time_saved_percent": 4.54279019032251,
+          "timing_range_percent": [
+            4.182395615069046,
+            4.637305169665629
+          ]
+        },
+        "late20": {
+          "N": 25000,
+          "errors": 1747,
+          "error_percent": 6.988,
+          "simultaneous_upper_percent": 7.57261017059794,
+          "errors_per_preparation": [
+            349,
+            332,
+            355,
+            385,
+            326
+          ],
+          "new_errors_vs_full": 505,
+          "corrected_errors_vs_full": 210,
+          "different_decisions_vs_full": 715,
+          "majority_vote_errors": 1796,
+          "visible_detectors": 1301,
+          "removed_detectors": 139,
+          "output_sha256": "9b6beb048a667d77b1f0de8e11314c014d3c53142e35b3518eaedcefd7800fb6",
+          "independent_python_spot_checks": 5,
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.81992404,
+              "case_seconds": 6.122745586000001,
+              "time_saved_percent": 10.222671834919728
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.8333399120000005,
+              "case_seconds": 6.0549803760000005,
+              "time_saved_percent": 11.390616389989994
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.677982964000001,
+              "case_seconds": 5.9399304630000005,
+              "time_saved_percent": 11.05202731092203
+            }
+          ],
+          "median_time_saved_percent": 11.05202731092203,
+          "timing_range_percent": [
+            10.222671834919728,
+            11.390616389989994
+          ]
+        },
+        "randA20": {
+          "N": 25000,
+          "errors": 1805,
+          "error_percent": 7.22,
+          "simultaneous_upper_percent": 7.8131948709036045,
+          "errors_per_preparation": [
+            369,
+            362,
+            352,
+            385,
+            337
+          ],
+          "new_errors_vs_full": 722,
+          "corrected_errors_vs_full": 369,
+          "different_decisions_vs_full": 1091,
+          "majority_vote_errors": 1891,
+          "visible_detectors": 1301,
+          "removed_detectors": 139,
+          "output_sha256": "ae22c9b6bef0a09b3a107fbfaf8b7d0f6ebe5a07c6e543e75368c23ff97ed9f7",
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.81992404,
+              "case_seconds": 6.082216711,
+              "time_saved_percent": 10.816943483141783
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.8333399120000005,
+              "case_seconds": 5.95028321,
+              "time_saved_percent": 12.92276856371901
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.677982964000001,
+              "case_seconds": 5.849543792,
+              "time_saved_percent": 12.405529880294564
+            }
+          ],
+          "median_time_saved_percent": 12.405529880294564,
+          "timing_range_percent": [
+            10.816943483141783,
+            12.92276856371901
+          ]
+        },
+        "randB20": {
+          "N": 25000,
+          "errors": 1812,
+          "error_percent": 7.248,
+          "simultaneous_upper_percent": 7.8422190673183385,
+          "errors_per_preparation": [
+            355,
+            349,
+            380,
+            382,
+            346
+          ],
+          "new_errors_vs_full": 743,
+          "corrected_errors_vs_full": 383,
+          "different_decisions_vs_full": 1126,
+          "majority_vote_errors": 1920,
+          "visible_detectors": 1301,
+          "removed_detectors": 139,
+          "output_sha256": "5f3ac25edbea8ced02c473dd5a01226ba2dcb2f48dcd1485069c3811b9e0807c",
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.81992404,
+              "case_seconds": 5.9078044610000005,
+              "time_saved_percent": 13.374336336449865
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.8333399120000005,
+              "case_seconds": 5.905456793,
+              "time_saved_percent": 13.578764278512601
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.677982964000001,
+              "case_seconds": 5.817143626,
+              "time_saved_percent": 12.890708805947181
+            }
+          ],
+          "median_time_saved_percent": 13.374336336449865,
+          "timing_range_percent": [
+            12.890708805947181,
+            13.578764278512601
+          ]
+        },
+        "sites30": {
+          "N": 25000,
+          "errors": 1894,
+          "error_percent": 7.576,
+          "simultaneous_upper_percent": 8.182033094208675,
+          "errors_per_preparation": [
+            383,
+            371,
+            379,
+            412,
+            349
+          ],
+          "new_errors_vs_full": 773,
+          "corrected_errors_vs_full": 331,
+          "different_decisions_vs_full": 1104,
+          "majority_vote_errors": 2111,
+          "visible_detectors": 1231,
+          "removed_detectors": 209,
+          "output_sha256": "6be141b15790078bed15e1978436e20fd9218841e6828215b38cbff164e53257",
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.81992404,
+              "case_seconds": 6.144222412,
+              "time_saved_percent": 9.90775885533176
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.8333399120000005,
+              "case_seconds": 6.137482417,
+              "time_saved_percent": 10.183270610876649
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.677982964000001,
+              "case_seconds": 6.069329291000001,
+              "time_saved_percent": 9.114334017938653
+            }
+          ],
+          "median_time_saved_percent": 9.90775885533176,
+          "timing_range_percent": [
+            9.114334017938653,
+            10.183270610876649
+          ]
+        },
+        "late30": {
+          "N": 25000,
+          "errors": 1957,
+          "error_percent": 7.828,
+          "simultaneous_upper_percent": 8.442888199629996,
+          "errors_per_preparation": [
+            370,
+            375,
+            410,
+            428,
+            374
+          ],
+          "new_errors_vs_full": 774,
+          "corrected_errors_vs_full": 269,
+          "different_decisions_vs_full": 1043,
+          "majority_vote_errors": 1977,
+          "visible_detectors": 1231,
+          "removed_detectors": 209,
+          "output_sha256": "4cc1f2f5d434c2a5454f6898c0cb3df34c733a61771eb391690d06c38e95e746",
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.81992404,
+              "case_seconds": 5.692610167000001,
+              "time_saved_percent": 16.529713034751037
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.8333399120000005,
+              "case_seconds": 5.645561085000001,
+              "time_saved_percent": 17.38211244129897
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.677982964000001,
+              "case_seconds": 5.570870292,
+              "time_saved_percent": 16.57854891167405
+            }
+          ],
+          "median_time_saved_percent": 16.57854891167405,
+          "timing_range_percent": [
+            16.529713034751037,
+            17.38211244129897
+          ]
+        },
+        "randA30": {
+          "N": 25000,
+          "errors": 1931,
+          "error_percent": 7.724,
+          "simultaneous_upper_percent": 8.33525637458169,
+          "errors_per_preparation": [
+            386,
+            396,
+            393,
+            400,
+            356
+          ],
+          "new_errors_vs_full": 897,
+          "corrected_errors_vs_full": 418,
+          "different_decisions_vs_full": 1315,
+          "majority_vote_errors": 2050,
+          "visible_detectors": 1231,
+          "removed_detectors": 209,
+          "output_sha256": "72dabfd98c5906d992730df62fbe294b97080362d89ab43085cbbf1180e2bb84",
+          "independent_python_spot_checks": 5,
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.81992404,
+              "case_seconds": 5.4935009610000005,
+              "time_saved_percent": 19.44923537594122
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.8333399120000005,
+              "case_seconds": 5.401786955,
+              "time_saved_percent": 20.949535299510792
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.677982964000001,
+              "case_seconds": 5.355631752000001,
+              "time_saved_percent": 19.801655966009434
+            }
+          ],
+          "median_time_saved_percent": 19.801655966009434,
+          "timing_range_percent": [
+            19.44923537594122,
+            20.949535299510792
+          ]
+        },
+        "randB30": {
+          "N": 25000,
+          "errors": 1953,
+          "error_percent": 7.812,
+          "simultaneous_upper_percent": 8.426331501594861,
+          "errors_per_preparation": [
+            417,
+            353,
+            404,
+            409,
+            370
+          ],
+          "new_errors_vs_full": 925,
+          "corrected_errors_vs_full": 424,
+          "different_decisions_vs_full": 1349,
+          "majority_vote_errors": 2015,
+          "visible_detectors": 1231,
+          "removed_detectors": 209,
+          "output_sha256": "dcd35ec5f909dbd553250b7e6f4ab4b9c55fe28c09cc6986669ccb9aef9184f1",
+          "timing_on_1000_shots": [
+            {
+              "pass": "pass0",
+              "full_seconds": 6.81992404,
+              "case_seconds": 5.464520959000001,
+              "time_saved_percent": 19.874166824297934
+            },
+            {
+              "pass": "pass1",
+              "full_seconds": 6.8333399120000005,
+              "case_seconds": 5.453395962,
+              "time_saved_percent": 20.194282265641228
+            },
+            {
+              "pass": "pass2",
+              "full_seconds": 6.677982964000001,
+              "case_seconds": 5.415151870000001,
+              "time_saved_percent": 18.91036710946602
+            }
+          ],
+          "median_time_saved_percent": 19.874166824297934,
+          "timing_range_percent": [
+            18.91036710946602,
+            20.194282265641228
+          ]
+        }
+      }
+    }
+  },
+  "selection": {
+    "candidates": {
+      "full": {
+        "worse_error_percent": 5.984,
+        "worse_upper_percent": 6.529248635379716,
+        "common_time_saved_percent": 0.0,
+        "mean_time_saved_percent": 0.0
+      },
+      "sites10": {
+        "worse_error_percent": 6.492,
+        "worse_upper_percent": 7.057636515417453,
+        "common_time_saved_percent": 2.4168352310879104,
+        "mean_time_saved_percent": 2.4331604064949994
+      },
+      "late10": {
+        "worse_error_percent": 6.62,
+        "worse_upper_percent": 7.19061718314956,
+        "common_time_saved_percent": 5.478498102978991,
+        "mean_time_saved_percent": 5.5052132366277595
+      },
+      "randA10": {
+        "worse_error_percent": 6.516,
+        "worse_upper_percent": 7.0825750028911285,
+        "common_time_saved_percent": 4.729836782135354,
+        "mean_time_saved_percent": 5.4048733010215395
+      },
+      "randB10": {
+        "worse_error_percent": 6.516,
+        "worse_upper_percent": 7.0825750028911285,
+        "common_time_saved_percent": 5.358320938731365,
+        "mean_time_saved_percent": 5.580251068793579
+      },
+      "sites20": {
+        "worse_error_percent": 7.232,
+        "worse_upper_percent": 7.825634120855793,
+        "common_time_saved_percent": 4.292048084203293,
+        "mean_time_saved_percent": 4.417419137262901
+      },
+      "late20": {
+        "worse_error_percent": 7.036,
+        "worse_upper_percent": 7.622400937204474,
+        "common_time_saved_percent": 11.05202731092203,
+        "mean_time_saved_percent": 11.261969372752306
+      },
+      "randA20": {
+        "worse_error_percent": 7.256,
+        "worse_upper_percent": 7.850511232624317,
+        "common_time_saved_percent": 12.405529880294564,
+        "mean_time_saved_percent": 13.052627082330769
+      },
+      "randB20": {
+        "worse_error_percent": 7.248,
+        "worse_upper_percent": 7.8422190673183385,
+        "common_time_saved_percent": 13.374336336449865,
+        "mean_time_saved_percent": 13.751415255037035
+      },
+      "sites30": {
+        "worse_error_percent": 7.576,
+        "worse_upper_percent": 8.182033094208675,
+        "common_time_saved_percent": 9.90775885533176,
+        "mean_time_saved_percent": 10.42296514908313
+      },
+      "late30": {
+        "worse_error_percent": 7.828,
+        "worse_upper_percent": 8.442888199629996,
+        "common_time_saved_percent": 16.57854891167405,
+        "mean_time_saved_percent": 17.3550448609244
+      },
+      "randA30": {
+        "worse_error_percent": 7.844,
+        "worse_upper_percent": 8.45944415950855,
+        "common_time_saved_percent": 19.801655966009434,
+        "mean_time_saved_percent": 20.143009553639835
+      },
+      "randB30": {
+        "worse_error_percent": 7.812,
+        "worse_upper_percent": 8.426331501594861,
+        "common_time_saved_percent": 19.874166824297934,
+        "mean_time_saved_percent": 20.28301746242061
+      }
+    },
+    "at_most_6_5": "sites10",
+    "at_most_6_0": "full",
+    "best_single_basis_at_most_6_5": {
+      "X": "randB10",
+      "Z": "late10"
+    },
+    "sensitivity": {
+      "6.0": "full",
+      "6.25": "full",
+      "6.5": "sites10",
+      "6.75": "late10",
+      "7.0": "late10"
+    },
+    "at_most_6_5_using_simultaneous_upper": null,
+    "by_rate": {
+      "10": {
+        "fastest_meeting_near_six": "sites10",
+        "lowest_worse_error": "sites10"
+      },
+      "20": {
+        "fastest_meeting_near_six": null,
+        "lowest_worse_error": "late20"
+      },
+      "30": {
+        "fastest_meeting_near_six": null,
+        "lowest_worse_error": "sites30"
+      }
+    },
+    "confirmation_arm": "sites10"
+  },
+  "confirmation": {
+    "X": {
+      "candidate": "sites10",
+      "full_seconds": 33.087633791,
+      "case_seconds": 31.974479709,
+      "time_saved_percent": 3.364260161458821,
+      "throughput_ratio": 1.0348138294080411
+    },
+    "Z": {
+      "candidate": "sites10",
+      "full_seconds": 32.941271501,
+      "case_seconds": 32.182614879,
+      "time_saved_percent": 2.3030581013758766,
+      "throughput_ratio": 1.0235734922364885
+    }
+  }
+}

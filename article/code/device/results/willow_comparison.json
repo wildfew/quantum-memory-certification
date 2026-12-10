@@ -1,0 +1,218 @@
+{
+  "records": [
+    {
+      "config": "d3_at_q6_7/X/r30",
+      "distance": 3,
+      "basis": "X",
+      "sim_shots": 6000,
+      "sim_seed": 729001,
+      "sim_greedy_misses": 276,
+      "sim_upper_95": 0.052879920000000004,
+      "hardware_start_zero_index": 25000,
+      "hardware_shots": 25000,
+      "hardware_greedy_misses": 8263,
+      "hardware_harmony_misses": 6849,
+      "paired": {
+        "both_correct": 14432,
+        "only_greedy_wrong": 3719,
+        "only_harmony_wrong": 2305,
+        "both_wrong": 4544
+      },
+      "original_degrees": {
+        "detector_incidence": 56,
+        "mechanism_adjacency": 158
+      },
+      "projected_degrees": {
+        "detector_incidence": 8,
+        "mechanism_adjacency": 14
+      },
+      "full_file_preparations": 10,
+      "hardware_evaluation_preparations": 5
+    },
+    {
+      "config": "d3_at_q6_7/Z/r30",
+      "distance": 3,
+      "basis": "Z",
+      "sim_shots": 6000,
+      "sim_seed": 729002,
+      "sim_greedy_misses": 241,
+      "sim_upper_95": 0.046645620000000006,
+      "hardware_start_zero_index": 25000,
+      "hardware_shots": 25000,
+      "hardware_greedy_misses": 6708,
+      "hardware_harmony_misses": 5388,
+      "paired": {
+        "both_correct": 16454,
+        "only_greedy_wrong": 3158,
+        "only_harmony_wrong": 1838,
+        "both_wrong": 3550
+      },
+      "original_degrees": {
+        "detector_incidence": 56,
+        "mechanism_adjacency": 158
+      },
+      "projected_degrees": {
+        "detector_incidence": 8,
+        "mechanism_adjacency": 14
+      },
+      "full_file_preparations": 10,
+      "hardware_evaluation_preparations": 5
+    },
+    {
+      "config": "d5_at_q6_5/X/r30",
+      "distance": 5,
+      "basis": "X",
+      "sim_shots": 6000,
+      "sim_seed": 729003,
+      "sim_greedy_misses": 301,
+      "sim_upper_95": 0.05731519000000001,
+      "hardware_start_zero_index": 25000,
+      "hardware_shots": 25000,
+      "hardware_greedy_misses": 7888,
+      "hardware_harmony_misses": 2751,
+      "paired": {
+        "both_correct": 15913,
+        "only_greedy_wrong": 6336,
+        "only_harmony_wrong": 1199,
+        "both_wrong": 1552
+      },
+      "original_degrees": {
+        "detector_incidence": 80,
+        "mechanism_adjacency": 258
+      },
+      "projected_degrees": {
+        "detector_incidence": 12,
+        "mechanism_adjacency": 22
+      },
+      "full_file_preparations": 10,
+      "hardware_evaluation_preparations": 5
+    },
+    {
+      "config": "d5_at_q6_5/Z/r30",
+      "distance": 5,
+      "basis": "Z",
+      "sim_shots": 6000,
+      "sim_seed": 729004,
+      "sim_greedy_misses": 302,
+      "sim_upper_95": 0.05749233000000001,
+      "hardware_start_zero_index": 25000,
+      "hardware_shots": 25000,
+      "hardware_greedy_misses": 8158,
+      "hardware_harmony_misses": 2499,
+      "paired": {
+        "both_correct": 15772,
+        "only_greedy_wrong": 6729,
+        "only_harmony_wrong": 1070,
+        "both_wrong": 1429
+      },
+      "original_degrees": {
+        "detector_incidence": 80,
+        "mechanism_adjacency": 258
+      },
+      "projected_degrees": {
+        "detector_incidence": 12,
+        "mechanism_adjacency": 22
+      },
+      "full_file_preparations": 10,
+      "hardware_evaluation_preparations": 5
+    },
+    {
+      "config": "d7_at_q6_7/X/r30",
+      "distance": 7,
+      "basis": "X",
+      "sim_shots": 6000,
+      "sim_seed": 729005,
+      "sim_greedy_misses": 254,
+      "sim_upper_95": 0.048964900000000006,
+      "hardware_start_zero_index": 25000,
+      "hardware_shots": 25000,
+      "hardware_greedy_misses": 8807,
+      "hardware_harmony_misses": 1475,
+      "paired": {
+        "both_correct": 15508,
+        "only_greedy_wrong": 8017,
+        "only_harmony_wrong": 685,
+        "both_wrong": 790
+      },
+      "original_degrees": {
+        "detector_incidence": 80,
+        "mechanism_adjacency": 268
+      },
+      "projected_degrees": {
+        "detector_incidence": 12,
+        "mechanism_adjacency": 22
+      },
+      "full_file_preparations": 10,
+      "hardware_evaluation_preparations": 5
+    },
+    {
+      "config": "d7_at_q6_7/Z/r30",
+      "distance": 7,
+      "basis": "Z",
+      "sim_shots": 6000,
+      "sim_seed": 729006,
+      "sim_greedy_misses": 250,
+      "sim_upper_95": 0.048251760000000005,
+      "hardware_start_zero_index": 25000,
+      "hardware_shots": 25000,
+      "hardware_greedy_misses": 8987,
+      "hardware_harmony_misses": 1454,
+      "paired": {
+        "both_correct": 15337,
+        "only_greedy_wrong": 8209,
+        "only_harmony_wrong": 676,
+        "both_wrong": 778
+      },
+      "original_degrees": {
+        "detector_incidence": 80,
+        "mechanism_adjacency": 268
+      },
+      "projected_degrees": {
+        "detector_incidence": 12,
+        "mechanism_adjacency": 22
+      },
+      "full_file_preparations": 10,
+      "hardware_evaluation_preparations": 5
+    }
+  ],
+  "preparation": {
+    "detector": 56,
+    "discovery_rounds": 30,
+    "tested_rules": 12,
+    "matching_rules": [
+      [
+        28,
+        35,
+        "equal"
+      ]
+    ],
+    "frozen_rule": "sweep[28] == sweep[35]",
+    "by_duration": {
+      "30": {
+        "blocks": 10,
+        "high": 4,
+        "matching_blocks": 10
+      },
+      "10": {
+        "blocks": 10,
+        "high": 4,
+        "matching_blocks": 10
+      },
+      "13": {
+        "blocks": 10,
+        "high": 4,
+        "matching_blocks": 10
+      },
+      "50": {
+        "blocks": 10,
+        "high": 8,
+        "matching_blocks": 10
+      },
+      "70": {
+        "blocks": 10,
+        "high": 2,
+        "matching_blocks": 10
+      }
+    }
+  }
+}
